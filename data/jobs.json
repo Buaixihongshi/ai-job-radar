@@ -13,7 +13,7 @@
     "requirements": "",
     "url": "http://careers.tencent.com/jobdesc.html?postId=2079125521983254528",
     "publish_date": "2026年11月18日",
-    "scraped_at": "2026-12-02 22:13:32",
+    "scraped_at": "2026-12-03 10:56:23",
     "keywords_matched": [],
     "category": "大模型/AI测试"
   },
@@ -31,7 +31,7 @@
     "requirements": "",
     "url": "http://careers.tencent.com/jobdesc.html?postId=2078028283043299328",
     "publish_date": "2026年11月16日",
-    "scraped_at": "2026-12-02 22:13:32",
+    "scraped_at": "2026-12-03 10:56:23",
     "keywords_matched": [],
     "category": "大模型/AI测试"
   },
@@ -48,8 +48,8 @@
     "description": "1.负责腾讯云AI Infra平台及大语言模型的测试与评测工作，包括但不限于模型精度、推理性能、长稳压测、平台功能、高可用及环境建设能力等；\n2.负责分析产品需求、业务架构与大模型部署及推理配置变化，设计有针对性的评测方法与评测集，建设完善的模型评测体系；\n3.负责产品与模型评测的研效建设，包括但不限于大规模评测流水线、容器沙箱隔离、自动化门禁、评估结果有效性检验及测试诊断工具的开发工作；\n4.积极探索并引入测试新技术与方法，主导基于 Agent、Skill、MCP 的智能化测试、AI 评测提效与自动化闭环工作流建设，提升测试效率与交付质量。",
     "requirements": "",
     "url": "http://careers.tencent.com/jobdesc.html?postId=2095048211722059776",
-    "publish_date": "2026年10月29日",
-    "scraped_at": "2026-12-02 22:13:32",
+    "publish_date": "2026年12月03日",
+    "scraped_at": "2026-12-03 10:56:23",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -67,7 +67,7 @@
     "requirements": "",
     "url": "http://careers.tencent.com/jobdesc.html?postId=2098283820326502400",
     "publish_date": "2026年11月25日",
-    "scraped_at": "2026-12-02 22:13:42",
+    "scraped_at": "2026-12-03 10:56:34",
     "keywords_matched": [],
     "category": "测试开发(AI方向)"
   },
@@ -85,7 +85,7 @@
     "requirements": "",
     "url": "http://careers.tencent.com/jobdesc.html?postId=2099394519744294912",
     "publish_date": "2026年11月05日",
-    "scraped_at": "2026-12-02 22:13:42",
+    "scraped_at": "2026-12-03 10:56:34",
     "keywords_matched": [],
     "category": "大模型/AI测试"
   },
@@ -103,7 +103,7 @@
     "requirements": "",
     "url": "http://careers.tencent.com/jobdesc.html?postId=2097613233291702272",
     "publish_date": "2026年11月05日",
-    "scraped_at": "2026-12-02 22:13:42",
+    "scraped_at": "2026-12-03 10:56:34",
     "keywords_matched": [],
     "category": "测试开发(AI方向)"
   },
@@ -121,7 +121,7 @@
     "requirements": "",
     "url": "http://careers.tencent.com/jobdesc.html?postId=2100835560338927616",
     "publish_date": "2026年11月30日",
-    "scraped_at": "2026-12-02 22:14:18",
+    "scraped_at": "2026-12-03 10:57:08",
     "keywords_matched": [],
     "category": "测试开发(AI方向)"
   },
@@ -139,7 +139,7 @@
     "requirements": "",
     "url": "http://careers.tencent.com/jobdesc.html?postId=2100502397540548608",
     "publish_date": "2026年09月17日",
-    "scraped_at": "2026-12-02 22:14:18",
+    "scraped_at": "2026-12-03 10:57:08",
     "keywords_matched": [],
     "category": "测试开发(AI方向)"
   },
@@ -157,7 +157,7 @@
     "requirements": "",
     "url": "http://careers.tencent.com/jobdesc.html?postId=2113112723431796736",
     "publish_date": "2026年10月22日",
-    "scraped_at": "2026-12-02 22:14:28",
+    "scraped_at": "2026-12-03 10:57:19",
     "keywords_matched": [],
     "category": "AI/Agent产品"
   },
@@ -175,25 +175,7 @@
     "requirements": "",
     "url": "http://careers.tencent.com/jobdesc.html?postId=2089943379306786816",
     "publish_date": "2026年11月17日",
-    "scraped_at": "2026-12-02 22:14:28",
-    "keywords_matched": [],
-    "category": "AI/Agent产品"
-  },
-  {
-    "job_id": "2088450750270324736",
-    "platform": "tencent",
-    "title": "AI产品经理-AI平台（Agent）方向",
-    "company": "腾讯",
-    "department": "CDG",
-    "location": "深圳",
-    "experience": "两年以上工作经验",
-    "education": "",
-    "salary": "",
-    "description": "1.负责金融科技AI平台产品的规划、设计和迭代，覆盖 Agent 研发流程、观测、追踪、安全、调优及成本控制等方案；\n2.负责金融科技AI工具平台，挖掘技术/非技术用户内部场景痛点，完善产品能力；\n3.参与组织级研发体系升级，梳理并设计多角色 Agent协同产品解决方案；\n4.建立 AI 服务效果评估治理，通过数据、用户反馈和 Badcase 持续优化产品。",
-    "requirements": "",
-    "url": "http://careers.tencent.com/jobdesc.html?postId=2088450750270324736",
-    "publish_date": "2026年11月13日",
-    "scraped_at": "2026-12-02 22:14:28",
+    "scraped_at": "2026-12-03 10:57:19",
     "keywords_matched": [],
     "category": "AI/Agent产品"
   },
@@ -211,7 +193,7 @@
     "requirements": "",
     "url": "http://careers.tencent.com/jobdesc.html?postId=2110653070814916608",
     "publish_date": "2026年10月22日",
-    "scraped_at": "2026-12-02 22:14:28",
+    "scraped_at": "2026-12-03 10:57:19",
     "keywords_matched": [],
     "category": "AI/Agent产品"
   },
@@ -229,7 +211,7 @@
     "requirements": "",
     "url": "http://careers.tencent.com/jobdesc.html?postId=2109847133833310208",
     "publish_date": "2026年10月13日",
-    "scraped_at": "2026-12-02 22:14:28",
+    "scraped_at": "2026-12-03 10:57:19",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -247,7 +229,7 @@
     "requirements": "",
     "url": "http://careers.tencent.com/jobdesc.html?postId=2123589033367093248",
     "publish_date": "2026年11月27日",
-    "scraped_at": "2026-12-02 22:14:28",
+    "scraped_at": "2026-12-03 10:57:19",
     "keywords_matched": [],
     "category": "AI/Agent产品"
   },
@@ -265,7 +247,7 @@
     "requirements": "",
     "url": "http://careers.tencent.com/jobdesc.html?postId=2098252455568654336",
     "publish_date": "2026年11月17日",
-    "scraped_at": "2026-12-02 22:14:28",
+    "scraped_at": "2026-12-03 10:57:19",
     "keywords_matched": [],
     "category": "AI/Agent产品"
   },
@@ -283,7 +265,7 @@
     "requirements": "",
     "url": "http://careers.tencent.com/jobdesc.html?postId=2089604837229641728",
     "publish_date": "2026年11月20日",
-    "scraped_at": "2026-12-02 22:15:04",
+    "scraped_at": "2026-12-03 10:57:55",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -301,7 +283,7 @@
     "requirements": "",
     "url": "http://careers.tencent.com/jobdesc.html?postId=2101997688525602816",
     "publish_date": "2026年10月19日",
-    "scraped_at": "2026-12-02 22:15:05",
+    "scraped_at": "2026-12-03 10:57:56",
     "keywords_matched": [],
     "category": "AI/Agent产品"
   },
@@ -319,7 +301,7 @@
     "requirements": "",
     "url": "http://careers.tencent.com/jobdesc.html?postId=2100396691214745600",
     "publish_date": "2026年11月05日",
-    "scraped_at": "2026-12-02 22:15:26",
+    "scraped_at": "2026-12-03 10:58:18",
     "keywords_matched": [],
     "category": "大模型/AI测试"
   },
@@ -337,7 +319,7 @@
     "requirements": "",
     "url": "http://careers.tencent.com/jobdesc.html?postId=2100399124452130816",
     "publish_date": "2026年11月05日",
-    "scraped_at": "2026-12-02 22:15:26",
+    "scraped_at": "2026-12-03 10:58:18",
     "keywords_matched": [],
     "category": "大模型/AI测试"
   },
@@ -355,7 +337,7 @@
     "requirements": "",
     "url": "http://careers.tencent.com/jobdesc.html?postId=2115025978001637376",
     "publish_date": "2026年10月27日",
-    "scraped_at": "2026-12-02 22:15:26",
+    "scraped_at": "2026-12-03 10:58:18",
     "keywords_matched": [],
     "category": "AI/Agent产品"
   },
@@ -373,7 +355,7 @@
     "requirements": "",
     "url": "http://careers.tencent.com/jobdesc.html?postId=2110268821418979328",
     "publish_date": "2026年10月21日",
-    "scraped_at": "2026-12-02 22:15:39",
+    "scraped_at": "2026-12-03 10:58:31",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -391,27 +373,27 @@
     "requirements": "",
     "url": "http://careers.tencent.com/jobdesc.html?postId=1997884330793394176",
     "publish_date": "2026年11月29日",
-    "scraped_at": "2026-12-02 22:15:39",
+    "scraped_at": "2026-12-03 10:58:31",
     "keywords_matched": [],
     "category": "Agent评测"
   },
   {
-    "job_id": "100018640019",
+    "job_id": "100061120002",
     "platform": "quark",
-    "title": "千问事业部-千问Agent 产品专家-AI 办公场景-北京",
+    "title": "千问事业部-AI应用研发工程师（夸克质量方向）-广州",
     "company": "阿里巴巴",
     "department": "",
-    "location": "北京",
+    "location": "广州",
     "experience": "3年以上",
     "education": "本科",
     "salary": "",
-    "description": "1、负责千问办公/学习场景的AI产品功能与场景策略的探索和落地，围绕用户核心需求定义场景解决方案，完成产品方案落地\n2、聚焦大模型场景应用创新，规划 AI Agent 产品发展路线，跟踪行业动态洞察技术发展趋势，输出前瞻性的产品解决方案\n3、结合用户数据设计产品机制与算法策略，制定可持续迭代的数据评估体系，协同上下游团队提升用户转化效率与产品体验上限。",
-    "requirements": "1、本科及以上学历，3年以上互联网行业产品工作经验，有大型 agent 项目成功案例经验优先，有AI Office、AI 语音项目经验优先；\n2、能清晰定义产品效果预期和评估标准，理解模型能力边界，能够与算法和评测团队协作推动模型能力规划、评测体系建设和效果改善。\n3、对AI产品体验有敏感度，能从用户视角判断回答质量、交互效率、流程顺畅度和场景价值，并形成可执行的产品优化方案。\n4、责任心强，良好的执行力和抗压能力，自我驱动。",
-    "url": "https://talent.quark.cn/off-campus/position-detail?positionId=100018640019",
+    "description": "1. 负责夸克浏览器、夸克网盘、网盘 Agent、扫描王、扫描王 Agent 等产品的业务质量保障工作，参与产品需求和架构设计评审，评估技术架构合理性与可测性，在 AI 功能设计阶段前置质量视角（效果评测口径、兜底策略、灰度方案）；\n2. 推进测试全流程AI提效并设计配套的质量保障体系：用大模型、Agent、MCP 工具重构用例生成、测试数据构造、环境编排、结果校验等测试环节，攻克UI逻辑测试、端到端自动化等质量保障难题；对 Skill 类能力建设白盒门禁、对 Agent 类能力建设评测介入机制，定义各测试环节的自动化接管路径与人机分工，提升业务测试效率和质量；\n3. 建设线上监控与问题 trace 能力，分析业务/技术指标与异常模式，保障线上服务稳定性，驱动用户体验不断提升；\n4. 通过业务全链路数据分析、用户行为分析、效果评测、体验与质量视角的竞对分析等手段，帮助业务找到目标达成路径的核心问题，驱动解决，赋能业务。",
+    "requirements": "1. 3年以上研发或质量工程经验，计算机理论基础扎实，至少精通一门编程语言（Python / Java / TypeScript 优先），能独立完成工具、服务与自动化系统的设计与交付，而不止于脚本编写；熟练使用AI Coding，能对 AI 方案、代码做批判性审查，把控产出质量；\n2. 对 AI Agent 具备基础的工程认知，具备使用大模型 / Agent 解决实际业务问题并真实落地的案例；理解工具调用、上下文管理、多 Agent 编排、Eval 的作用与能力边界。能针对测试场景设计并落地 Agent 或工具链（需求解析、用例生成、执行编排、结果裁决等），了解模型幻觉、输出不稳定等问题的工程化应对方法；\n3. 熟悉互联网产品的设计开发流程，具备用户型产品的端基础、功能、性能、稳定性测试经验，以及线上稳定性与体验水位监控、问题分析能力；有网盘、知识库、图像/视频等复杂链路和效果评测经验者优先（如 文档总结、知识文档、AI写作、AI 生图等）；\n4. 有数据驱动意识，能把质量目标拆成口径清晰、可被追问的指标（如有效Bug率、线上漏出率、首包耗时、效果通过率、Skill 采纳率），用数据辅助质量决策、体验提升与业务目标达成；\n5. 良好的沟通协作能力，目标导向；有好奇心和探索能力，面对不确定需求场景能主动定义问题、推动对齐解决；对测试领域和效能工程有热情，愿意把个人实践抽象成可被他人复用的方法论或工具，并在团队内外分享。",
+    "url": "https://talent.quark.cn/off-campus/position-detail?positionId=100061120002",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:16:47",
+    "scraped_at": "2026-12-03 10:59:33",
     "keywords_matched": [],
-    "category": "AI/Agent产品"
+    "category": "大模型/AI测试"
   },
   {
     "job_id": "100041880001",
@@ -427,7 +409,25 @@
     "requirements": "1. 1年以上互联网AI产品或Agent产品经验，有AI对话、Agent、电商相关经验者优先，能够独立完成问题分析、方案设计与上线验证。\n2. 有强烈的好奇心和探索欲，熟悉并持续体验各类AI Agent产品；思维活跃，具备较强的创新能力，善于结合产品洞察与真实消费场景，探索新的对话交互与决策辅助方式，并通过原型和实验快速验证想法。\n3. 理解模型能力与边界，具备Prompt设计、检索增强、效果评测或Agent应用实践经验，能够与算法、工程团队有效沟通。\n4. 具备较强的学习能力，能够利用AI工具独立快速进行用户行为分析和数据分析，独立通过AI协同产出产品demo和相关工作台，推进产品高效迭代。",
     "url": "https://talent.quark.cn/off-campus/position-detail?positionId=100041880001",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:16:47",
+    "scraped_at": "2026-12-03 10:59:33",
+    "keywords_matched": [],
+    "category": "AI/Agent产品"
+  },
+  {
+    "job_id": "100018640019",
+    "platform": "quark",
+    "title": "千问事业部-千问Agent 产品专家-AI 办公场景-北京",
+    "company": "阿里巴巴",
+    "department": "",
+    "location": "北京",
+    "experience": "3年以上",
+    "education": "本科",
+    "salary": "",
+    "description": "1、负责千问办公/学习场景的AI产品功能与场景策略的探索和落地，围绕用户核心需求定义场景解决方案，完成产品方案落地\n2、聚焦大模型场景应用创新，规划 AI Agent 产品发展路线，跟踪行业动态洞察技术发展趋势，输出前瞻性的产品解决方案\n3、结合用户数据设计产品机制与算法策略，制定可持续迭代的数据评估体系，协同上下游团队提升用户转化效率与产品体验上限。",
+    "requirements": "1、本科及以上学历，3年以上互联网行业产品工作经验，有大型 agent 项目成功案例经验优先，有AI Office、AI 语音项目经验优先；\n2、能清晰定义产品效果预期和评估标准，理解模型能力边界，能够与算法和评测团队协作推动模型能力规划、评测体系建设和效果改善。\n3、对AI产品体验有敏感度，能从用户视角判断回答质量、交互效率、流程顺畅度和场景价值，并形成可执行的产品优化方案。\n4、责任心强，良好的执行力和抗压能力，自我驱动。",
+    "url": "https://talent.quark.cn/off-campus/position-detail?positionId=100018640019",
+    "publish_date": "",
+    "scraped_at": "2026-12-03 10:59:33",
     "keywords_matched": [],
     "category": "AI/Agent产品"
   },
@@ -445,7 +445,7 @@
     "requirements": "● 有 AI 产品、策略产品或 Agent 相关经验，具备 Agent、Skill 效果优化的实际项目经历，并能说明方法和结果。\n● 深度使用主流 Agent 产品，理解大模型、工具调用、Skill 和评测的基本机制与能力边界。\n● 具备较强的逻辑分析、数据分析和问题拆解能力，能够从复杂任务和失败案例中定位关键问题。\n● 具备较强的自驱力、学习能力和跨团队协作能力，能够在目标明确、路径尚未成熟的环境中推进结果。\n加分项\n有 Office、生产力工具或复杂文档处理经验；有 Agent 评测、Prompt、Workflow、AI Coding 或数据分析经验；能够通过原型或代码快速验证策略。Office 经验仅为加分项，不是必需条件。",
     "url": "https://talent.quark.cn/off-campus/position-detail?positionId=100055940003",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:16:47",
+    "scraped_at": "2026-12-03 10:59:33",
     "keywords_matched": [],
     "category": "AI/Agent产品"
   },
@@ -463,7 +463,7 @@
     "requirements": "1、本科及以上学历，计算机科学/人工智能/软件工程/大数据技术/统计学或相关专业优先考虑；\n2、2年以上大模型相关工作经验（评测 / 训练 / 安全 / 数据任一方向均可），有评测体系设计、Benchmark 构建、安全策略运营、安全红队测试经验者优先；\n3、了解大模型的基础原理，熟悉大模型的安全风险与威胁模式，熟悉多模态/Agent原理和风险者优先考虑；\n4、具备优秀的PE和 Agent搭建能力，能基于评测业务需求独立设计/迭代 PE与 Agent 系统，实现评测样本生成、评测评分等核心环节的自动化；懂Python等编程语言者、有AI coding实践经验者优先；\n5、具备较强的数据分析能力和逻辑表达能力，能挖掘线上case以及输出清晰的归因分析报告；\n6、具备良好的跨团队沟通与协作推动能力，能有效联动训练、策略、产品等团队解决安全问题；\n7、具有很强的自驱力和学习能力，能够自主研究 AI 行业变化、跟踪技术新范式与新工具的使用，并将其转化为工作方法的持续优化。",
     "url": "https://talent.quark.cn/off-campus/position-detail?positionId=100018640025",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:16:47",
+    "scraped_at": "2026-12-03 10:59:33",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -481,7 +481,7 @@
     "requirements": "1. 本科及以上学历，电子、计算机、通信、自动化等相关专业，3年以上智能终端软件测试相关工作经验；\n2. 熟悉Android/Linux系统，扎实的通信原理、计算机理论基础，对AI智能硬件WiFi、蓝牙有深入研究或担当测试Owner；\n3. 有很强的学习能力，可快速理解新业务和新产品，具备用户体验敏感度；\n4. 聪明、自驱、抗压能力强，较好的沟通协调和团队协作能力。",
     "url": "https://talent.quark.cn/off-campus/position-detail?positionId=100058060003",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:16:47",
+    "scraped_at": "2026-12-03 10:59:33",
     "keywords_matched": [],
     "category": "大模型/AI测试"
   },
@@ -499,7 +499,7 @@
     "requirements": "1. 本科及以上学历，3-5 年及以上互联网产品经验，有独立负责一个完整产品方向或多个核心模块、并对结果负责的经历。\n2. 具备复杂交互链路的产品方案设计能力，能从用户的真实任务出发拆解问题，设计出可落地、可验证的用户体验。\n3. 理解大模型与 Agent 的基本原理、能力边界及发展趋势，了解任务规划、工具调用、Memory、上下文管理等环节对产品效果的影响方式。\n4. 具备体验判断与效果分析能力，能结合真实用户任务定义评价标准，通过评测、实验与数据分析验证改进是否有效。\n5. 数据驱动意识强，熟悉 A/B 实验与漏斗分析方法，能独立设计实验、解读数据，并据此做出明确的产品取舍。\n6. 优秀的跨团队沟通与推进能力，能同时与算法、工程、设计、业务对齐目标并落地，有独立决策并承担结果的意愿。\n7. 具备 AI Native 的工作方式：深度使用主流 AI 产品与 AI 编程工具，能通过 Prompt、Workflow、Agent 或自建原型自己动手验证产品假设，而不是仅依赖研发完成产品探索。",
     "url": "https://talent.quark.cn/off-campus/position-detail?positionId=100055960003",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:16:47",
+    "scraped_at": "2026-12-03 10:59:33",
     "keywords_matched": [],
     "category": "AI/Agent产品"
   },
@@ -517,7 +517,7 @@
     "requirements": "1. 2 年及以上产品运营或增长运营经验，曾独立负责产品运营项目，有可验证的用户增长成果。\n2. 具备整体运营规划与落地能力，能够把复杂产品能力转化为清晰的场景价值，统筹推广与用户运营。\n3. 具备较强的数据分析能力，熟悉转化漏斗、用户分层、留存和渠道效果评估，能够基于数据优化策略。\n4. 深度使用 AI 助手或 Agent 产品，理解用户采用与持续使用的关键阻力，具备较强的跨团队协调和项目推进能力。\n加分项\n有 AI 产品、桌面工具或效率应用运营经验；有新产品从 0 到 1、社区或创作者运营经验；有运营团队建设或复杂跨部门项目统筹经验。",
     "url": "https://talent.quark.cn/off-campus/position-detail?positionId=100055900003",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:16:47",
+    "scraped_at": "2026-12-03 10:59:33",
     "keywords_matched": [],
     "category": "AI/Agent产品"
   },
@@ -535,7 +535,7 @@
     "requirements": "1. 3 年以上研发或质量工程经验，计算机理论基础扎实，至少精通一门编程语言（Python / Java / TypeScript 优先），能独立完成工具、服务与自动化系统的设计与交付，而不止于脚本编写；\n2. 对 AI Agent 具备真实的工程认知而非概念了解：理解工具调用、上下文管理、多 Agent 编排、Eval 的作用与能力边界，有用大模型 / Agent 解决实际业务问题并真实落地的案例，AI 工具是日常工作方式而不是偶尔点缀；\n3. 熟悉互联网产品的设计开发流程，具备用户型产品的功能、性能、稳定性测试经验，以及线上稳定性与体验水位监控、问题分析能力；有生成式内容（图像 / 视频 / 文本）效果评测、多模态测试、长生成链路（多端/复杂入参/意图/润色/模型推理）质量经验者优先；\n4. 有数据驱动意识，能把质量目标拆成口径清晰、可被追问的指标（如有效缺陷、线上漏出率、首包耗时、效果通过率、Skill 采纳率），用数据辅助质量决策、体验提升与业务目标达成；\n5. 良好的沟通协作能力与强 owner ship，能在需求模糊、无先例的场景下主动定义问题、推动跨团队对齐；愿意把个人实践抽象成可被他人复用的方法论或工具并在团队内外分享。\n\n加分项：\n● 主导过某业务域从 0 到 1 的 AI 原生方案设计与落地，方案被跨团队采用或复用；\n● 有组织级评测体系、质量平台或工具链建设经验，能抽象出统一接口与标准，而非堆叠烟囱式工具；\n● 指标驱动，能评估 AI 方案与传统方案的成本效益，在多条技术路径中给出有依据的选择，并对结果负责。",
     "url": "https://talent.quark.cn/off-campus/position-detail?positionId=100032580002",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:16:47",
+    "scraped_at": "2026-12-03 10:59:33",
     "keywords_matched": [],
     "category": "大模型/AI测试"
   },
@@ -553,7 +553,7 @@
     "requirements": "1. 3年以上质量工程经验，计算机理论基础扎实，至少精通一门编程语言（Python / Java / TypeScript 优先），能独立完成工具、服务与自动化系统的设计与交付，而不止于脚本编写；熟练使用AI Coding，能对 AI 方案、代码做批判性审查，把控产出质量；\n2. 对 AI Agent 具备基础的工程认知，具备使用大模型 / Agent 解决实际业务问题并真实落地的案例；理解工具调用、上下文管理、多 Agent 编排、Eval 的作用与能力边界。能针对测试场景设计并落地 Agent 或工具链（需求解析、用例生成、执行编排、结果裁决等），了解模型幻觉、输出不稳定等问题的工程化应对方法；\n3. 熟悉互联网产品的设计开发流程，具备用户型产品的功能、性能、稳定性测试经验，以及线上稳定性与体验水位监控、问题分析能力；有网盘、知识库、图像/视频等复杂链路和效果评测经验者优先（如 文档总结、知识文档、AI写作、AI 生图等）；\n4. 有数据驱动意识，能把质量目标拆成口径清晰、可被追问的指标（如有效缺陷、线上漏出率、首包耗时、效果通过率、Skill 采纳率），用数据辅助质量决策、体验提升与业务目标达成；\n5. 良好的沟通协作能力，目标导向；有好奇心和探索能力，面对不确定需求场景能主动定义问题、推动对齐解决；对测试领域和效能工程有热情，愿意把个人实践抽象成可被他人复用的方法论或工具，并在团队内外分享。",
     "url": "https://talent.quark.cn/off-campus/position-detail?positionId=100033500001",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:16:47",
+    "scraped_at": "2026-12-03 10:59:33",
     "keywords_matched": [],
     "category": "大模型/AI测试"
   },
@@ -571,7 +571,7 @@
     "requirements": "1、本科及以上学历，3年以上互联网行业产品工作经验，有大型agent项目成功案例者优先；\n2、具备良好的数据意识和结果导向，能够结合评测、用户反馈持续优化产品；\n3、具备较强的项目推动和跨团队协作能力，能够适应快速变化和不确定的工作环境；\n4、同时拥有AI平台产品、用户产品经验者优先",
     "url": "https://talent.quark.cn/off-campus/position-detail?positionId=100033200001",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:16:47",
+    "scraped_at": "2026-12-03 10:59:33",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -589,7 +589,7 @@
     "requirements": "1.三年以上互联网产品经理工作经验，逻辑清晰，执行力强，有用增产品、AIGC视频素材相关产品经验者优先；\n2.数理思维强、逻辑能力强，具备优秀的数据处理和分析能力，深入理解渠道和人群特征，能准确判断不同人群应该对应使用什么样的素材创意；\n3.具备较强的产品规划能力，熟悉各类AIGC模型能力，善于应用各类AI工具，能提出创新性、可行性的解决方案并主动落地实施；\n3.优秀的沟通协调能力和项目管理能力，能快速响应和解决项目落地过程中的各种问题，主动担当，勇于创新，有较好的抗压能力；\n4.对AI时代的发展动态有深入的理解，对AI前沿技术、大模型发展有敏感度和好奇心，善于学习和研究，AI驾驭能力强。",
     "url": "https://talent.quark.cn/off-campus/position-detail?positionId=100048440008",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:16:47",
+    "scraped_at": "2026-12-03 10:59:33",
     "keywords_matched": [],
     "category": "AI/Agent产品"
   },
@@ -607,7 +607,7 @@
     "requirements": "1、本科及以上学历，计算机相关专业；\n2、有3年以上测试或质量保障经验，有AI/大模型/AI智能穿戴软硬件/互联网产品经验者优先；\n3、熟悉至少一种自动化测试技术栈（如Python/Java），具备接口测试、功能测试实战经验；\n4、能够从业务视角定义质量问题并推动解决，具备模型效果用户场景评测能力者优先；\n5、了解大模型的基本原理和常见应用场景（Token、Memery、意图识别、RAG、Agent、Skill、MCP等），理解Agent/Workflow编排逻辑；\n6、对AI技术有好奇心，关注AI发展趋势，热衷实践新方案，有AI眼镜/可穿戴设备/XR设备使用或测试经验者优先。",
     "url": "https://talent.quark.cn/off-campus/position-detail?positionId=100010700004",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:16:47",
+    "scraped_at": "2026-12-03 10:59:33",
     "keywords_matched": [],
     "category": "大模型/AI测试"
   },
@@ -625,9 +625,63 @@
     "requirements": "1、3 年以上研发或质量工程经验，计算机理论基础扎实，至少精通一门编程语言（Python / Java / TypeScript 优先），能独立完成工具、服务与自动化系统的设计与交付，而不止于脚本编写；\n2、对 AI Agent 具备真实的工程认知而非概念了解：理解工具调用、上下文管理、多 Agent 编排、Eval 的作用与能力边界，有用大模型 / Agent 解决实际业务问题并真实落地的案例，AI 工具是日常工作方式而不是偶尔点缀；\n3、熟悉互联网产品的设计开发流程，具备用户型产品的功能、性能、稳定性测试经验，以及线上稳定性与体验水位监控、问题分析能力；有生成式内容（文档类/小程序/网页/图片/ 文本）效果评测、多模态测试、长生成链路（多端/复杂入参/意图/模型推理）质量经验者优先；\n4、有数据驱动意识，能把质量目标拆成口径清晰、可被追问的指标（如有效缺陷、线上漏出率、首包耗时、效果通过率、Skill 采纳率），用数据辅助质量决策、体验提升与业务目标达成；\n5、良好的沟通协作能力与强 owner ship，能在需求模糊、无先例的场景下主动定义问题、推动跨团队对齐；愿意把个人实践抽象成可被他人复用的方法论或工具并在团队内外分享。\n\n加分项：\n1、主导过某业务域从 0 到 1 的 AI 原生方案设计与落地，方案被跨团队采用或复用；\n2、有组织级评测体系、质量平台或工具链建设经验，能抽象出统一接口与标准；\n3、指标驱动，能评估 AI 方案与传统方案的成本效益，在多条技术路径中给出有依据的选择，并对结果负责。",
     "url": "https://talent.quark.cn/off-campus/position-detail?positionId=100032600005",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:16:47",
+    "scraped_at": "2026-12-03 10:59:33",
     "keywords_matched": [],
     "category": "大模型/AI测试"
+  },
+  {
+    "job_id": "100061120002",
+    "platform": "alibaba",
+    "title": "千问事业部-AI应用研发工程师（夸克质量方向）-广州",
+    "company": "阿里巴巴",
+    "department": "",
+    "location": "广州",
+    "experience": "3年以上",
+    "education": "本科",
+    "salary": "",
+    "description": "1. 负责夸克浏览器、夸克网盘、网盘 Agent、扫描王、扫描王 Agent 等产品的业务质量保障工作，参与产品需求和架构设计评审，评估技术架构合理性与可测性，在 AI 功能设计阶段前置质量视角（效果评测口径、兜底策略、灰度方案）；\n2. 推进测试全流程AI提效并设计配套的质量保障体系：用大模型、Agent、MCP 工具重构用例生成、测试数据构造、环境编排、结果校验等测试环节，攻克UI逻辑测试、端到端自动化等质量保障难题；对 Skill 类能力建设白盒门禁、对 Agent 类能力建设评测介入机制，定义各测试环节的自动化接管路径与人机分工，提升业务测试效率和质量；\n3. 建设线上监控与问题 trace 能力，分析业务/技术指标与异常模式，保障线上服务稳定性，驱动用户体验不断提升；\n4. 通过业务全链路数据分析、用户行为分析、效果评测、体验与质量视角的竞对分析等手段，帮助业务找到目标达成路径的核心问题，驱动解决，赋能业务。",
+    "requirements": "1. 3年以上研发或质量工程经验，计算机理论基础扎实，至少精通一门编程语言（Python / Java / TypeScript 优先），能独立完成工具、服务与自动化系统的设计与交付，而不止于脚本编写；熟练使用AI Coding，能对 AI 方案、代码做批判性审查，把控产出质量；\n2. 对 AI Agent 具备基础的工程认知，具备使用大模型 / Agent 解决实际业务问题并真实落地的案例；理解工具调用、上下文管理、多 Agent 编排、Eval 的作用与能力边界。能针对测试场景设计并落地 Agent 或工具链（需求解析、用例生成、执行编排、结果裁决等），了解模型幻觉、输出不稳定等问题的工程化应对方法；\n3. 熟悉互联网产品的设计开发流程，具备用户型产品的端基础、功能、性能、稳定性测试经验，以及线上稳定性与体验水位监控、问题分析能力；有网盘、知识库、图像/视频等复杂链路和效果评测经验者优先（如 文档总结、知识文档、AI写作、AI 生图等）；\n4. 有数据驱动意识，能把质量目标拆成口径清晰、可被追问的指标（如有效Bug率、线上漏出率、首包耗时、效果通过率、Skill 采纳率），用数据辅助质量决策、体验提升与业务目标达成；\n5. 良好的沟通协作能力，目标导向；有好奇心和探索能力，面对不确定需求场景能主动定义问题、推动对齐解决；对测试领域和效能工程有热情，愿意把个人实践抽象成可被他人复用的方法论或工具，并在团队内外分享。",
+    "url": "https://talent.alibaba.com/off-campus/position-detail?positionId=100061120002",
+    "publish_date": "",
+    "scraped_at": "2026-12-03 11:01:20",
+    "keywords_matched": [],
+    "category": "大模型/AI测试"
+  },
+  {
+    "job_id": "100048740003",
+    "platform": "alibaba",
+    "title": "高德-高级测试开发工程师-北京",
+    "company": "阿里巴巴",
+    "department": "",
+    "location": "北京",
+    "experience": "2年以上",
+    "education": "本科",
+    "salary": "",
+    "description": "职位描述：\n1、负责导航规划、地图渲染、地图数据编译等核心服务端系统的全面质量保障和测试体系建设；\n2、发现工作中的痛点与低效问题，将大模型能力应用到质量保障各环节，包括但不限于：基于LLM的测试用例生成、基于多模态模型的效果评测与异常检测、基于Agent的自动化测试与问题归因分析，从挖掘场景→方案设计→技术落地→收益度量全流程参与；\n3、关注行业技术（LLM、多模态模型、AIGC等）发展，不断丰富测试能力；",
+    "requirements": "岗位要求：\n1、本科及以上学历，计算机相关专业优先，具备良好的沟通协作和问题分析能力；\n2、掌握 Python / Java 等一门或多门语言，了解 Spring AI、LangChain 等框架，具备从 0 到 1 独立完成 AI 工具/平台开发的经验；\n3、有以下一个或多个方向的实际落地经验优先：LLM应用（Prompt Engineering、RAG、Agent等）、多模态模型（图像/视频理解、生成模型）、模型微调、AI在测试领域的应用（如自动生成用例、智能评测、缺陷分析等）。\n4、有大型互联网、地图、大数据等领域测试经验者优先。",
+    "url": "https://talent.alibaba.com/off-campus/position-detail?positionId=100048740003",
+    "publish_date": "",
+    "scraped_at": "2026-12-03 11:01:20",
+    "keywords_matched": [],
+    "category": "测试开发(AI方向)"
+  },
+  {
+    "job_id": "100041880001",
+    "platform": "alibaba",
+    "title": "千问事业部-AI agent产品经理-消费决策方向",
+    "company": "阿里巴巴",
+    "department": "",
+    "location": "北京, 杭州",
+    "experience": "3年以上",
+    "education": "本科",
+    "salary": "",
+    "description": "1. 负责千问消费决策相关意图的对话效果优化，围绕意图理解、回答质量进行效果优化，提升该场景下的业务规模及用户体验。\n2. 基于对用户行为的洞察，结合深度数据分析，定义关键业务指标（如DAU、留存、使用深度等），通过产品创新和策略优化，推动用户规模和使用深度实现增长。\n3. 协同算法、工程团队，通过Prompt优化、对话策略设计和模型能力迭代改善回答效果，平衡思考深度、响应耗时与阅读体验。\n4. 深入分析真实对话与用户反馈，建设消费决策场景评测集，结合人工和自动化评测、线上数据和A/B实验，验证需求和分析数据，通过数据飞轮持续推动产品迭代。",
+    "requirements": "1. 1年以上互联网AI产品或Agent产品经验，有AI对话、Agent、电商相关经验者优先，能够独立完成问题分析、方案设计与上线验证。\n2. 有强烈的好奇心和探索欲，熟悉并持续体验各类AI Agent产品；思维活跃，具备较强的创新能力，善于结合产品洞察与真实消费场景，探索新的对话交互与决策辅助方式，并通过原型和实验快速验证想法。\n3. 理解模型能力与边界，具备Prompt设计、检索增强、效果评测或Agent应用实践经验，能够与算法、工程团队有效沟通。\n4. 具备较强的学习能力，能够利用AI工具独立快速进行用户行为分析和数据分析，独立通过AI协同产出产品demo和相关工作台，推进产品高效迭代。",
+    "url": "https://talent.alibaba.com/off-campus/position-detail?positionId=100041880001",
+    "publish_date": "",
+    "scraped_at": "2026-12-03 11:01:20",
+    "keywords_matched": [],
+    "category": "AI/Agent产品"
   },
   {
     "job_id": "100060800001",
@@ -643,7 +697,7 @@
     "requirements": "1. 计算机、软件工程、人工智能或相关专业本科及以上学历；1年以上后端开发经验，具备大模型 / Agent 应用的完整落地实战经历（有可讲清楚的生产案例，而非仅 Demo）。\n2. 工程能力扎实：精通 Python / Go / Java 中至少一门后端主流语言，具备高并发、微服务架构及数据库 / 缓存的工程实战能力，能独立负责核心模块的设计与交付。\n3. Agent 领域深度理解：熟悉大模型应用开发全链路，熟练使用 LangChain / LangGraph 等框架，掌握 Prompt Engineering、RAG、Function Calling 与长上下文治理技巧，理解主流 Agent 范式（ReAct、Plan-and-Execute、Multi-Agent）的适用边界与取舍。\n4. 评估与数据敏感度*：具备 Agent 系统评测经验，能设计 Baseline 测试集、构建与迭代 Benchmark，并通过归因分析持续提升回答质量与任务完成率。\n5. 综合素质：逻辑思维清晰，自驱力强，沟通协作顺畅，能适应快速迭代的研发节奏，对 AI 领域有强烈的兴趣驱动。",
     "url": "https://talent.alibaba.com/off-campus/position-detail?positionId=100060800001",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:18:35",
+    "scraped_at": "2026-12-03 11:01:20",
     "keywords_matched": [],
     "category": "AI/Agent产品"
   },
@@ -661,7 +715,7 @@
     "requirements": "1、本科及以上学历，3年以上互联网行业产品工作经验，有大型 agent 项目成功案例经验优先，有AI Office、AI 语音项目经验优先；\n2、能清晰定义产品效果预期和评估标准，理解模型能力边界，能够与算法和评测团队协作推动模型能力规划、评测体系建设和效果改善。\n3、对AI产品体验有敏感度，能从用户视角判断回答质量、交互效率、流程顺畅度和场景价值，并形成可执行的产品优化方案。\n4、责任心强，良好的执行力和抗压能力，自我驱动。",
     "url": "https://talent.alibaba.com/off-campus/position-detail?positionId=100018640019",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:18:35",
+    "scraped_at": "2026-12-03 11:01:20",
     "keywords_matched": [],
     "category": "AI/Agent产品"
   },
@@ -679,7 +733,7 @@
     "requirements": "本科及以上学历，计算机科学／电子工程相关专业；\n3年以上软件开发及测试工作经验;\n对于主流深度学习框架有测试开发经验者优先，如tensorflow、torch、paddlepaddle等；\n有基于 CUDA 的测试开发经验者优先;\n熟练操作Linux系统，有在uniinux环境下工作经验；\n熟练掌握汇编，c/c++, Python, Shell等一种或者多种语言。\n熟悉缺陷管理流程，包括系统性的进行缺陷追踪，分析和定位；\n有实际操作经验使用Gitlab，Github等代码维护工具，和敏捷开发工具",
     "url": "https://talent.alibaba.com/off-campus/position-detail?positionId=7000029606",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:18:35",
+    "scraped_at": "2026-12-03 11:01:20",
     "keywords_matched": [],
     "category": "测试开发(AI方向)"
   },
@@ -697,7 +751,7 @@
     "requirements": "1.熟悉 LLM 基础概念：Prompt、Agent、RLHF/RLVR、Reward Model、LLM-as-Judge。\n2.懂数据标注业务：数据设计、标注规范（Guideline）、质检方法、IAA 一致性指标。\n3.数据驱动：能设计指标、做漏斗分析、做 A/B 或质量对照实验。\n4.动手能力：定义标注规范和验收标准，并做原型。",
     "url": "https://talent.alibaba.com/off-campus/position-detail?positionId=100049480001",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:18:35",
+    "scraped_at": "2026-12-03 11:01:20",
     "keywords_matched": [],
     "category": "AI/Agent产品"
   },
@@ -715,7 +769,7 @@
     "requirements": "1、本科及以上学历；计算机科学、软件工程、人工智能等相关专业，医学专业优先；\n2、优秀的文档能力和跨团队沟通能力，能清晰表达评测结论与改进建议。\n3、有大模型评测经验，在大模型团队负责评测工作。",
     "url": "https://talent.alibaba.com/off-campus/position-detail?positionId=100059560004",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:18:35",
+    "scraped_at": "2026-12-03 11:01:20",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -733,7 +787,7 @@
     "requirements": "职位要求：\n● 计算机、电子、通信、自动化等相关专业本科及以上学历，3 年以上服务器、芯片或相关领域测试/验证经验；\n● 具备扎实的 Linux 基础，熟悉常用命令、系统日志分析、性能与调试工具（perf、ftrace、dmesg、rasdaemon、ipmitool、lspci、numactl 等）；\n● 掌握至少一种脚本语言（Python / Shell / Tcl），具备独立开发测试脚本与自动化工具的能力；\n在以下任一技术方向具备专长即可，不要求全部覆盖：\n● 内存与高速 IO：DDR（训练、ECC、RAS、信号完整性）、PCIe、CXL、UCIE、Ethernet、NVMe 等高速接口；\n● Linux 基础软件：内核、操作系统、虚拟化（KVM/QEMU）、文件系统、存储栈、设备驱动；\n● 上层软件与负载：数据库、Java、容器（Docker/K8s）、通用 benchmark（SPEC、STREAM、fio、iperf、MLPerf 等）；\n● AI 模块：GPU/NPU 加速卡、AI 框架适配、AI 性能与稳定性验证；\n● 固件与板级管理：BMC（IPMI/Redfish）、UEFI/BIOS、CPLD、OpenSBI、带外管理与固件升级。\n● 有较强的责任心与协作意识，能适应项目关键节点的高强度交付节奏。\n优先考虑： \n● 有服务器解决方案（整机方案设计与交付）经验者；\n● 有服务器整机验证经验，熟悉整机测试流程与量产验证要求者；\n● 有 BKC 验证经验，熟悉固件/驱动/OS/器件版本组合管理与基线发布流程者；\n● 有RISC-V 服务器平台或国产芯片平台验证经验者；",
     "url": "https://talent.alibaba.com/off-campus/position-detail?positionId=100055860009",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:18:35",
+    "scraped_at": "2026-12-03 11:01:20",
     "keywords_matched": [],
     "category": "大模型/AI测试"
   },
@@ -751,7 +805,7 @@
     "requirements": "1、本科及以上学历，具备2年以上相关经验，有成功AI产品运营落地案例优先。\n2、具有Eval-first思维：主导设计Evaluation sets、Golden Dataset、LLM-as-Judge方案，拿到明确应用效果者优先\n3、AI工具使用经验：能使用Agent/AI应用构建平台或AI编程工具快速搭建产品原型，验证AI方案可行性。\n4、对大模型应用有较深理解，熟悉LLM原理、Agent架构、RAG、Multi-Agent等AI产品设计方法，能将 AI能力与业务场景深度结合。\n5、具备较强的逻辑思维及学习能力，优秀的项目管理和沟通协作能力，并有一定创新能力。",
     "url": "https://talent.alibaba.com/off-campus/position-detail?positionId=100011680033",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:18:35",
+    "scraped_at": "2026-12-03 11:01:20",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -769,7 +823,7 @@
     "requirements": "我们希望你\n1. 有搜索、推荐、信息流、内容社区或 AI 产品经验，对 AI/LLM 在搜索场景的应用有深入理解，有 Agentic Search、对话式导购、AI 内容生成等相关产品经验优先\n2. 具备优秀的 数据敏感度，能从用户行为数据中提炼产品洞察，有搜索 Query 分析、用户动线分析经验，能够系统拆解 Query 意图、召回、排序、个性化、结果组织与承接链路，知道一次体验问题应该通过产品、算法、供给还是交互解决。\n3. 熟悉服饰等强视觉、强风格行业，理解穿搭、店铺调性与内容素材对消费决策的影响，理解“明确找货”与“灵感发现”的差异，能够在内容感、浏览效率和交易效率之间做出有依据的取舍。\n4. 对大模型和 Agentic 产品有实际认知，理解模型能力边界、延迟、成本、缓存、可解释性与降级策略，能够判断什么时候应该用 AI、什么时候不应该。\n5. 能把抽象目标转化为可执行的产品机制，并推动算法、数据、设计、研发和业务伙伴围绕同一验证目标协同落地。\n6. 具备扎实的数据与实验能力，能提出可证伪的假设、冻结非实验变量、建立指标口径，并识别相关性、选择偏差与真实因果增量。\n\n加分项\n• 对服饰穿搭、时尚趋势有热情和理解，对内容审美和素材真实性有判断力，并能把主观审美转化为可度量、可治理、可规模化的机制。\n• 有内容社区产品经验（小红书/抖音/得物等），理解内容型导购的用户心智\n• 有店铺/商家侧产品经验，理解店铺装修、素材生产、商家运营逻辑\n• 有从 0 到 1 建设新场域、新用户心智或大规模增长产品的经验。\n\n为什么值得加入\n\t这是一个边界相对独立、可以更大胆验证 AI 新交互的搜索场域，也是一项横跨搜索理解、推荐策略、内容供给、交互设计和增长实验的产品工作。你面对的不是一次页面改版，而是一次重新定义搜索发现体验的机会：既能影响大规模真实用户，也能沉淀可反哺主搜索的长期能力。\n\t如果你希望亲手建立一种新的搜索消费体验，欢迎加入我们。",
     "url": "https://talent.alibaba.com/off-campus/position-detail?positionId=100040220005",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:18:35",
+    "scraped_at": "2026-12-03 11:01:20",
     "keywords_matched": [],
     "category": "AI/Agent产品"
   },
@@ -787,7 +841,7 @@
     "requirements": "1. 3 年以上产品工作经验，有 AI 产品或大模型应用相关实践；优秀者可放宽年限，我们更看重能力密度而非资历\n2. 日常深度使用主流大模型与 AI 工具（Chat/Agent/Coding 类均可），能独立完成 Prompt 设计、Agent 搭建或原型验证，对模型能力边界有真实体感\n3. 熟悉大模型应用的关键能力（如 Agent、工具调用、RAG、评测方法），能独立完成 AI 产品的方案设计与效果验收\n4. 有行业化产品或 B 端 SaaS 经验者优先，有餐饮、零售或生活服务行业背景加分\n5. 学习速度快、好奇心强，结果导向、对数据敏感，习惯用评测与量化指标驱动产品迭代\n6. 具备良好的跨团队协同能力，能推动算法、工程、业务团队共同达成目标",
     "url": "https://talent.alibaba.com/off-campus/position-detail?positionId=100059480002",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:18:35",
+    "scraped_at": "2026-12-03 11:01:20",
     "keywords_matched": [],
     "category": "AI/Agent产品"
   },
@@ -805,27 +859,9 @@
     "requirements": "1、本科及以上学历，计算机、人工智能、软件工程、统计学、数学等相关专业；具备 2 年以上软件测试、质量工程、AI 应用评测或效果优化经验，有大模型或 AI Agent 落地经验。\n2、理解 AI Native 应用架构及 Agent 核心链路，熟悉 Prompt、RAG/向量检索、Skill、记忆、知识库、工具调用、任务规划和多轮交互等技术或组件。\n3、具备端到端业务效果意识，能够从业务目标出发定义成功标准、设计评测指标，并建立离线评测与线上业务效果的关联。\n4、熟悉 Agent 评测体系建设，能够综合运用自动化评测、规则评测、LLM-as-a-Judge、人工评测及红蓝对抗等方法，并理解其偏差和适用边界。\n5、具备问题挖掘、数据分析和实验设计能力，能够结合评测结果与执行轨迹完成根因分析，通过 A/B 测试或版本对比验证优化收益。\n6、熟练使用 Python、Java 等至少一种编程语言，具备评测集与反馈数据管理、自动化评测、数据处理或评测工具开发能力。\n7、具备较强的业务理解、跨团队协作和结果推动能力，能够独立承担 Agent 应用或核心组件的效果评测与优化，并对最终交付效果负责。",
     "url": "https://talent.alibaba.com/off-campus/position-detail?positionId=100059820006",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:18:35",
+    "scraped_at": "2026-12-03 11:01:20",
     "keywords_matched": [],
     "category": "Agent评测"
-  },
-  {
-    "job_id": "100041880001",
-    "platform": "alibaba",
-    "title": "千问事业部-AI agent产品经理-消费决策方向",
-    "company": "阿里巴巴",
-    "department": "",
-    "location": "北京, 杭州",
-    "experience": "3年以上",
-    "education": "本科",
-    "salary": "",
-    "description": "1. 负责千问消费决策相关意图的对话效果优化，围绕意图理解、回答质量进行效果优化，提升该场景下的业务规模及用户体验。\n2. 基于对用户行为的洞察，结合深度数据分析，定义关键业务指标（如DAU、留存、使用深度等），通过产品创新和策略优化，推动用户规模和使用深度实现增长。\n3. 协同算法、工程团队，通过Prompt优化、对话策略设计和模型能力迭代改善回答效果，平衡思考深度、响应耗时与阅读体验。\n4. 深入分析真实对话与用户反馈，建设消费决策场景评测集，结合人工和自动化评测、线上数据和A/B实验，验证需求和分析数据，通过数据飞轮持续推动产品迭代。",
-    "requirements": "1. 1年以上互联网AI产品或Agent产品经验，有AI对话、Agent、电商相关经验者优先，能够独立完成问题分析、方案设计与上线验证。\n2. 有强烈的好奇心和探索欲，熟悉并持续体验各类AI Agent产品；思维活跃，具备较强的创新能力，善于结合产品洞察与真实消费场景，探索新的对话交互与决策辅助方式，并通过原型和实验快速验证想法。\n3. 理解模型能力与边界，具备Prompt设计、检索增强、效果评测或Agent应用实践经验，能够与算法、工程团队有效沟通。\n4. 具备较强的学习能力，能够利用AI工具独立快速进行用户行为分析和数据分析，独立通过AI协同产出产品demo和相关工作台，推进产品高效迭代。",
-    "url": "https://talent.alibaba.com/off-campus/position-detail?positionId=100041880001",
-    "publish_date": "",
-    "scraped_at": "2026-12-02 22:18:35",
-    "keywords_matched": [],
-    "category": "AI/Agent产品"
   },
   {
     "job_id": "100055940003",
@@ -841,7 +877,7 @@
     "requirements": "● 有 AI 产品、策略产品或 Agent 相关经验，具备 Agent、Skill 效果优化的实际项目经历，并能说明方法和结果。\n● 深度使用主流 Agent 产品，理解大模型、工具调用、Skill 和评测的基本机制与能力边界。\n● 具备较强的逻辑分析、数据分析和问题拆解能力，能够从复杂任务和失败案例中定位关键问题。\n● 具备较强的自驱力、学习能力和跨团队协作能力，能够在目标明确、路径尚未成熟的环境中推进结果。\n加分项\n有 Office、生产力工具或复杂文档处理经验；有 Agent 评测、Prompt、Workflow、AI Coding 或数据分析经验；能够通过原型或代码快速验证策略。Office 经验仅为加分项，不是必需条件。",
     "url": "https://talent.alibaba.com/off-campus/position-detail?positionId=100055940003",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:18:35",
+    "scraped_at": "2026-12-03 11:01:20",
     "keywords_matched": [],
     "category": "AI/Agent产品"
   },
@@ -859,7 +895,7 @@
     "requirements": "1. 计算机、人工智能、软件工程或相关专业，本科及以上学历，3年以上测试开发或质量保障相关工作经验，有大模型/AI Agent项目经验者优先。\n2. 精通Python/Java至少一种编程语言，熟悉主流测试框架（如PyTest、JUnit）及自动化工具链，具备自动化测试和工具开发能力，有AI辅助测试开发经验优先。\n3. 了解AI推理/部署/应用开发流程，对AI Agent产品效果评测有深入理解和实践经验，有AI Agent产品或AIGC项目测试经验优先。\n4. 熟悉AI应用部署平台，有AI产品CI/CD流水线建设、Kubernetes、云产品测试&运维经验。\n5. 具备数据驱动思维，能够设计AI Agent产品效果评测指标和稳定性监控方案，基于数据驱动产品效果优化和质量改进。\n6. 具备良好的跨团队协作和沟通能力，能与算法、工程、产品团队高效协作。",
     "url": "https://talent.alibaba.com/off-campus/position-detail?positionId=100015843004",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:18:35",
+    "scraped_at": "2026-12-03 11:01:20",
     "keywords_matched": [],
     "category": "测试开发(AI方向)"
   },
@@ -877,7 +913,7 @@
     "requirements": "1、具备大模型应用或 Agent 产品从 0 到 1 的完整落地经验，理解Prompt 工程、工具调用与效果评测的基本原理和边界；\n2、用户体感好，会开车，对驾驶过程中的真实需求与安全约束有敏锐度，能把模糊的体验问题转换为清晰的功能需求；\n3、数据驱动，能自主完成效果分析与归因，对不确定性高的效果型产品有耐心，也能对齐可验证的目标；\n4、阳光、自驱，沟通真诚，执行力和目标感强，多团队协作具备灵活性；有地图导航、智能座舱或语音助手产品经验优先。",
     "url": "https://talent.alibaba.com/off-campus/position-detail?positionId=100042400002",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:18:35",
+    "scraped_at": "2026-12-03 11:01:20",
     "keywords_matched": [],
     "category": "AI/Agent产品"
   },
@@ -895,7 +931,7 @@
     "requirements": "1. 具备 3 年以上产品经验，独立负责过大模型应用或 Agent 产品的设计、上线与迭代。\n2. 关注 AI 前沿进展，深度使用过多款大模型和 Agent 产品，理解工具调用、工作流编排、上下文工程、记忆机制和多 Agent 协作。\n3. 动手能力强，能用 AI 编程工具快速搭建可运行的原型，并与工程师讨论实现路径和技术约束。\n加分项\n- 有用户增长、商业化或电商相关经验。\n- 有 Agent 产品从设计到上线的完整经验。",
     "url": "https://talent.alibaba.com/off-campus/position-detail?positionId=100050480002",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:18:35",
+    "scraped_at": "2026-12-03 11:01:20",
     "keywords_matched": [],
     "category": "AI/Agent产品"
   },
@@ -913,7 +949,7 @@
     "requirements": "1. 计算机相关专业本科及以上学历，3年以上平台研发或AI工程经验。\n2. 工程功底扎实，精通Python或Java至少一门，熟练使用Linux开发环境与Shell脚本自动化。\n3. 理解大模型评测体系，熟悉开源评测集与主流评测框架，具备评测框架、数据Pipeline、分布式任务调度或MLOps平台的设计与落地经验。\n4. 熟悉Docker、Kubernetes、Conda等环境隔离与资源调度技术，能独立处理复杂依赖管理与可复现性问题。\n5. 对AI评测有热情，看重指标设计的科学性与工程实现的严谨性；能阅读英文文献、分析开源项目源码，准确抽象评测集核心逻辑并完成平台化落地。\n加分项\n● 主导或深度参与过评测框架、评测流水线或MLOps平台的研发，有从0到1落地的经验。\n● 完成过SWE-bench、Terminal-Bench等主流评测集的平台化适配，熟悉Harbor等评测集规范标准。\n● 有Harness Engineering或将评测任务Agent化的实践，理解Agent评测原理与指标体系设计。\n● 在LLM-as-Judge、多智能体评判、人类偏好对齐等前沿评测范式上有探索或落地成果。\n● 在评测、大模型或AI工程相关的开源项目、论文或竞赛中有可展示的贡献。",
     "url": "https://talent.alibaba.com/off-campus/position-detail?positionId=100007720003",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:18:35",
+    "scraped_at": "2026-12-03 11:01:20",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -931,7 +967,7 @@
     "requirements": "1. 有 Android 或 iOS 原生开发经验 — 熟悉 Java/Kotlin（Android）或 Swift/Objective-C（iOS），有上架过 App 或完整项目开发经历。\n2. 具备代码审阅与质量判断能力 — 能读懂移动端代码，判断实现正确性、平台兼容性与稳定性问题，识别错误或低质答案。\n3. 熟悉移动端工程协作文件 — 理解 Gradle 构建配置、接口联调、Crash 分析、权限管理、版本兼容等移动端工程实践。\n4. 具备结构化表达与标准化能力 — 能把质检问题清晰描述为缺陷类型、判定依据、影响范围与整改建议，并沉淀为可复用的验收标准。\n5.深刻理解模型能力发展脉络，能预判下一阶段的标注和评测重点；熟悉从基础能力到复杂能力的演进路径。\n6.理解训练数据的分布和特点，能设计针对性的评测来检验数据效果；具备反作弊意识，能识别模型是\"\"真懂\"\"还是\"\"背题\"\"。\n加分项\n• 参与过大模型（LLM）数据项目标注/评测/质检 / 验收工作\"",
     "url": "https://talent.alibaba.com/off-campus/position-detail?positionId=100026180003",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:18:35",
+    "scraped_at": "2026-12-03 11:01:20",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -949,7 +985,7 @@
     "requirements": "1. 3 年以上测试或质量保障经验，有 AI/大模型产品经验者优先；\n2. 精通Python/Java/Shell等一种或者两种语言，具备扎实的工程化能力和系统设计能力；\n3. 能够从业务视角定义质量问题并推动解决；较强的责任心，具备良好的问题定位能力与跨团队协作能力；对技术有激情，喜欢钻研，能够结合技术发展提出创新想法并落地。",
     "url": "https://talent.alibaba.com/off-campus/position-detail?positionId=100035520001",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:18:35",
+    "scraped_at": "2026-12-03 11:01:20",
     "keywords_matched": [],
     "category": "测试开发(AI方向)"
   },
@@ -967,45 +1003,9 @@
     "requirements": "1. 本科及以上学历，有AI应用或策略产品的实际落地经验，具备扎实的产品能力，能够独立负责复杂问题并推动结果达成。\n2. 理解大模型的基本原理、能力边界及发展趋势，能够将模型与工具的变化转化为清晰的产品判断和优化方案。\n3. 具备良好的体验判断和效果分析能力，能够结合真实用户任务定义评价标准，通过评测、实验与数据分析验证改进效果。\n4. 对智能办公、内容创作或AI助手等场景有深入理解，能够识别用户价值，在效果、体验与实现成本之间做出合理取舍。\n5. 具备主人翁精神与跨职能协作能力，能够动手验证产品假设，与算法、数据、评测和研发团队共同推进持续迭代。\n加分项\n● 有AI办公、智能助手、内容生成或企业智能体的产品经验。\n● 有模型效果优化、评测体系建设或复杂AI应用落地经验。\n● 具备AI原生工作方式，熟练运用Prompt、Workflow、Agent及AI编程工具解决实际问题，提高个人与团队效率。",
     "url": "https://talent.alibaba.com/off-campus/position-detail?positionId=100048960006",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:18:35",
+    "scraped_at": "2026-12-03 11:01:20",
     "keywords_matched": [],
     "category": "AI/Agent产品"
-  },
-  {
-    "job_id": "100048740003",
-    "platform": "alibaba",
-    "title": "高德-高级测试开发工程师-北京",
-    "company": "阿里巴巴",
-    "department": "",
-    "location": "北京",
-    "experience": "2年以上",
-    "education": "本科",
-    "salary": "",
-    "description": "职位描述：\n1、负责导航规划、地图渲染、地图数据编译等核心服务端系统的全面质量保障和测试体系建设；\n2、发现工作中的痛点与低效问题，将大模型能力应用到质量保障各环节，包括但不限于：基于LLM的测试用例生成、基于多模态模型的效果评测与异常检测、基于Agent的自动化测试与问题归因分析，从挖掘场景→方案设计→技术落地→收益度量全流程参与；\n3、关注行业技术（LLM、多模态模型、AIGC等）发展，不断丰富测试能力；",
-    "requirements": "岗位要求：\n1、本科及以上学历，计算机相关专业优先，具备良好的沟通协作和问题分析能力；\n2、掌握 Python / Java 等一门或多门语言，了解 Spring AI、LangChain 等框架，具备从 0 到 1 独立完成 AI 工具/平台开发的经验；\n3、有以下一个或多个方向的实际落地经验优先：LLM应用（Prompt Engineering、RAG、Agent等）、多模态模型（图像/视频理解、生成模型）、模型微调、AI在测试领域的应用（如自动生成用例、智能评测、缺陷分析等）。\n4、有大型互联网、地图、大数据等领域测试经验者优先。",
-    "url": "https://talent.alibaba.com/off-campus/position-detail?positionId=100048740003",
-    "publish_date": "",
-    "scraped_at": "2026-12-02 22:18:35",
-    "keywords_matched": [],
-    "category": "测试开发(AI方向)"
-  },
-  {
-    "job_id": "100057920009",
-    "platform": "alibaba",
-    "title": "阿里云智能-测试开发工程师/专家-云原生质量&稳定性团队",
-    "company": "阿里巴巴",
-    "department": "",
-    "location": "杭州",
-    "experience": "3年以上",
-    "education": "本科",
-    "salary": "",
-    "description": "1.测试策略的制定和风险控制：具备较高的风险意识，能够协调多个开发团队，制定符合产品特点和风险需求的测试计划和策略，具备持续优化和调整测试结果的能力\n2.测试用例设计和测试自动化：关注产品的功能，性能，质量数据（迭代周期，功能列表，故障缺陷，质量趋势分析等），保证产品对外服务的稳定性。\n3.测试工具开发和维护：具备开发测试工具的能力，能够利用工具提升测试覆盖度和验收效率\n4.流程优化和效能提升：熟悉CICD，通过流程改进、测试技术革新或新技术的引入，提升工程效能和产品质量",
-    "requirements": "1.具备 java/C++/Go 的研发/测试工作经验，熟练掌握主流的go/java/python/shell的框架使用，了解原理，能开发测试框架、持续集成工具和插件；有工具平台的开发能力。\n2.有E2E测试经验、熟悉Playwright/Cypress/Selenium等框架，有完整的Web产品端到端测试经验，能独立搭建和维护自动化测试体系\n3.有大型的分布式系统的理论知识和测试/架构经验，了解主流技术和公共云相关的产品，有AI Agent产品，或云原生产品相关的测试&开发经验者优先考虑\n4.有做过分布式系统的专项性能测试、高可用测试、稳定性保障的经验者优先考虑\n5.在CICD（持续集成/持续交付）方面有经验，做过工程效能优化的经验者优先考虑\n6.有编写AI Agent经验，尤其是测试用例生成、以AI的方式优化工程效能的经验者优先",
-    "url": "https://talent.alibaba.com/off-campus/position-detail?positionId=100057920009",
-    "publish_date": "",
-    "scraped_at": "2026-12-02 22:18:35",
-    "keywords_matched": [],
-    "category": "测试开发(AI方向)"
   },
   {
     "job_id": "J106811",
@@ -1021,7 +1021,7 @@
     "requirements": "",
     "url": "https://talent.baidu.com/jobs/social-detail/J106811",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:20:48",
+    "scraped_at": "2026-12-03 11:03:10",
     "keywords_matched": [],
     "category": "测试开发(AI方向)"
   },
@@ -1039,7 +1039,7 @@
     "requirements": "",
     "url": "https://talent.baidu.com/jobs/social-detail/J98291",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:20:48",
+    "scraped_at": "2026-12-03 11:03:10",
     "keywords_matched": [],
     "category": "测试开发(AI方向)"
   },
@@ -1057,7 +1057,7 @@
     "requirements": "",
     "url": "https://talent.baidu.com/jobs/social-detail/J104700",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:20:48",
+    "scraped_at": "2026-12-03 11:03:10",
     "keywords_matched": [],
     "category": "测试开发(AI方向)"
   },
@@ -1075,7 +1075,7 @@
     "requirements": "",
     "url": "https://talent.baidu.com/jobs/social-detail/J104103",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:20:48",
+    "scraped_at": "2026-12-03 11:03:10",
     "keywords_matched": [],
     "category": "大模型/AI测试"
   },
@@ -1093,7 +1093,7 @@
     "requirements": "",
     "url": "https://talent.baidu.com/jobs/social-detail/J101151",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:21:36",
+    "scraped_at": "2026-12-03 11:03:57",
     "keywords_matched": [],
     "category": "AI/Agent产品"
   },
@@ -1111,7 +1111,7 @@
     "requirements": "",
     "url": "https://talent.baidu.com/jobs/social-detail/J100602",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:21:36",
+    "scraped_at": "2026-12-03 11:03:57",
     "keywords_matched": [],
     "category": "AI/Agent产品"
   },
@@ -1129,7 +1129,7 @@
     "requirements": "",
     "url": "https://talent.baidu.com/jobs/social-detail/J105400",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:21:36",
+    "scraped_at": "2026-12-03 11:03:57",
     "keywords_matched": [],
     "category": "AI/Agent产品"
   },
@@ -1147,7 +1147,7 @@
     "requirements": "",
     "url": "https://talent.baidu.com/jobs/social-detail/J106905",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:21:36",
+    "scraped_at": "2026-12-03 11:03:57",
     "keywords_matched": [],
     "category": "AI/Agent产品"
   },
@@ -1165,7 +1165,7 @@
     "requirements": "",
     "url": "https://talent.baidu.com/jobs/social-detail/J99563",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:21:36",
+    "scraped_at": "2026-12-03 11:03:57",
     "keywords_matched": [],
     "category": "AI/Agent产品"
   },
@@ -1183,7 +1183,7 @@
     "requirements": "",
     "url": "https://talent.baidu.com/jobs/social-detail/J107145",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:21:36",
+    "scraped_at": "2026-12-03 11:03:57",
     "keywords_matched": [],
     "category": "AI/Agent产品"
   },
@@ -1201,7 +1201,7 @@
     "requirements": "",
     "url": "https://talent.baidu.com/jobs/social-detail/J99223",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:21:36",
+    "scraped_at": "2026-12-03 11:03:57",
     "keywords_matched": [],
     "category": "AI/Agent产品"
   },
@@ -1219,7 +1219,7 @@
     "requirements": "",
     "url": "https://talent.baidu.com/jobs/social-detail/J99416",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:21:36",
+    "scraped_at": "2026-12-03 11:03:57",
     "keywords_matched": [],
     "category": "AI/Agent产品"
   },
@@ -1237,7 +1237,7 @@
     "requirements": "",
     "url": "https://talent.baidu.com/jobs/social-detail/J98474",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:21:36",
+    "scraped_at": "2026-12-03 11:03:57",
     "keywords_matched": [],
     "category": "AI/Agent产品"
   },
@@ -1255,7 +1255,7 @@
     "requirements": "",
     "url": "https://talent.baidu.com/jobs/social-detail/J92347",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:21:44",
+    "scraped_at": "2026-12-03 11:04:08",
     "keywords_matched": [],
     "category": "AI/Agent产品"
   },
@@ -1273,7 +1273,7 @@
     "requirements": "",
     "url": "https://talent.baidu.com/jobs/social-detail/J94402",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:21:44",
+    "scraped_at": "2026-12-03 11:04:08",
     "keywords_matched": [],
     "category": "AI/Agent产品"
   },
@@ -1291,7 +1291,7 @@
     "requirements": "",
     "url": "https://talent.baidu.com/jobs/social-detail/J100902",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:22:11",
+    "scraped_at": "2026-12-03 11:04:28",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -1309,7 +1309,7 @@
     "requirements": "",
     "url": "https://talent.baidu.com/jobs/social-detail/J98467",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:22:34",
+    "scraped_at": "2026-12-03 11:04:51",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -1327,7 +1327,7 @@
     "requirements": "",
     "url": "https://talent.baidu.com/jobs/social-detail/J104381",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:22:34",
+    "scraped_at": "2026-12-03 11:04:51",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -1345,7 +1345,7 @@
     "requirements": "",
     "url": "https://talent.baidu.com/jobs/social-detail/J105943",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:22:34",
+    "scraped_at": "2026-12-03 11:04:51",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -1363,7 +1363,7 @@
     "requirements": "",
     "url": "https://talent.baidu.com/jobs/social-detail/J107696",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:22:34",
+    "scraped_at": "2026-12-03 11:04:51",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -1381,7 +1381,7 @@
     "requirements": "",
     "url": "https://talent.baidu.com/jobs/social-detail/J106699",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:22:34",
+    "scraped_at": "2026-12-03 11:04:51",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -1399,7 +1399,7 @@
     "requirements": "",
     "url": "https://talent.baidu.com/jobs/social-detail/J105511",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:22:34",
+    "scraped_at": "2026-12-03 11:04:51",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -1417,7 +1417,7 @@
     "requirements": "1.计算机或相关专业本科及以上学历，5 年+ 互联网测试开发经验，其中 3 年+ 团队管理经验；\n2.对大型软件质量保障有成熟的方法论，熟练掌握测试需求分析和设计方法，熟悉 CI/CD 流程并有完整实践经验；\n3.对质量保障有深刻理解，能够建立和完善质量管理体系，有多业务域测试管理经验者优先；\n4.具备 AI 驱动测试的实践认知：熟悉 LLM 基本原理和 Prompt Engineering，了解 RAG、Agent 等 AI 应用范式；有 AI辅助测试用例生成、智能自动化测试的实践经验，能以数据驱动质量度量（线上问题率、拦截率、召回率）；\n5.自我驱动、独立思考、乐于接受挑战，善于沟通和事务推进，能在人手紧缺和高目标压力下统筹多线作战；\n6.有金融/支付类业务质量保障经验，或有 AI 测试平台从 0 到 1 搭建经验者优先。",
     "url": null,
     "publish_date": 1793864067000,
-    "scraped_at": "2026-12-02 22:23:20",
+    "scraped_at": "2026-12-03 11:05:39",
     "keywords_matched": [],
     "category": "大模型/AI测试"
   },
@@ -1435,7 +1435,7 @@
     "requirements": "1. 具备扎实的计算机知识和优秀的开发能力。\n2. 喜爱专研，善于深入分析问题，善于学习。\n3. 从事过一年及以上的3D渲染、性能分析或游戏性能保障工作。\n4. 熟悉UE或Unity引擎的渲染流程。\n5. 做事积极主动，执行力强，有责任感，能推动问题解决，有良好的团队精神和沟通能力。\n6. 具备以下至少一项条件尤佳：\n①具备手机、PC或主机平台高品质游戏性能分析经验；\n②熟悉手机、PC或主机平台的系统、驱动与硬件，了解其性能特性及优化方案；\n③熟悉shader优化；\n④跟进业界技术发展，熟悉如光线追踪、GPU Driven、实时GI等相关技术及优化手段。\n7. 熟练使用主流AI工具，能将其有效应用于日常工作中，或有搭建AI工作流/Agent系统的实战经验。",
     "url": null,
     "publish_date": 1794314478000,
-    "scraped_at": "2026-12-02 22:23:20",
+    "scraped_at": "2026-12-03 11:05:39",
     "keywords_matched": [],
     "category": "大模型/AI测试"
   },
@@ -1453,7 +1453,7 @@
     "requirements": "1. 具备一定的白盒能力，能够发现代码底层问题。有服务端框架测试或压测经历优先。\n2. 具备良好的沟通协作能力和外包管理能力。\n3. 较强的抗压能力，工作审慎务实。\n4. 积极主动，能够主动发现问题并且积极推动解决问题。\n5. 熟练使用主流AI工具，能将其有效应用于日常工作中，或有搭建AI工作流/Agent系统的实战经验。",
     "url": null,
     "publish_date": 1794314478000,
-    "scraped_at": "2026-12-02 22:23:20",
+    "scraped_at": "2026-12-03 11:05:39",
     "keywords_matched": [],
     "category": "大模型/AI测试"
   },
@@ -1471,7 +1471,7 @@
     "requirements": "1. 具备扎实的计算机知识和优秀的开发能力。\n2. 喜爱专研，善于深入分析问题，善于学习。\n3. 从事过一年及以上的3D渲染、性能分析或游戏性能保障工作。\n4. 熟悉UE或Unity引擎的渲染流程。\n5. 做事积极主动，执行力强，有责任感，能推动问题解决，有良好的团队精神和沟通能力。\n6. 具备以下至少一项条件尤佳：\n①具备手机、PC或主机平台高品质游戏性能分析经验；\n②熟悉手机、PC或主机平台的系统、驱动与硬件，了解其性能特性及优化方案；\n③熟悉shader优化；\n④跟进业界技术发展，熟悉如光线追踪、GPU Driven、实时GI等相关技术及优化手段。\n7. 熟练使用主流AI工具，能将其有效应用于日常工作中，或有搭建AI工作流/Agent系统的实战经验。",
     "url": null,
     "publish_date": 1796175988000,
-    "scraped_at": "2026-12-02 22:23:20",
+    "scraped_at": "2026-12-03 11:05:39",
     "keywords_matched": [],
     "category": "大模型/AI测试"
   },
@@ -1489,7 +1489,7 @@
     "requirements": "",
     "url": "https://zhaopin.meituan.com/web/social-recruitment/4387197037",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:27:44",
+    "scraped_at": "2026-12-03 11:10:09",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -1507,7 +1507,7 @@
     "requirements": "",
     "url": "https://zhaopin.meituan.com/web/social-recruitment/4950692713",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:27:44",
+    "scraped_at": "2026-12-03 11:10:09",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -1543,7 +1543,7 @@
     "requirements": "",
     "url": "https://zhaopin.meituan.com/web/social-recruitment/4736527116",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:27:44",
+    "scraped_at": "2026-12-03 11:10:09",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -1561,7 +1561,7 @@
     "requirements": "",
     "url": "https://zhaopin.meituan.com/web/social-recruitment/3246787138",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:27:44",
+    "scraped_at": "2026-12-03 11:10:09",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -1579,7 +1579,7 @@
     "requirements": "",
     "url": "https://zhaopin.meituan.com/web/social-recruitment/4754858709",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:27:44",
+    "scraped_at": "2026-12-03 11:10:09",
     "keywords_matched": [],
     "category": "大模型/AI测试"
   },
@@ -1597,7 +1597,7 @@
     "requirements": "",
     "url": "https://zhaopin.meituan.com/web/social-recruitment/4792416536",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:27:44",
+    "scraped_at": "2026-12-03 11:10:09",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -1615,7 +1615,7 @@
     "requirements": "",
     "url": "https://zhaopin.meituan.com/web/social-recruitment/4877708574",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:27:44",
+    "scraped_at": "2026-12-03 11:10:09",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -1633,7 +1633,7 @@
     "requirements": "",
     "url": "https://zhaopin.meituan.com/web/social-recruitment/4721277378",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:27:44",
+    "scraped_at": "2026-12-03 11:10:09",
     "keywords_matched": [],
     "category": "测试开发(AI方向)"
   },
@@ -1651,7 +1651,7 @@
     "requirements": "",
     "url": "https://zhaopin.meituan.com/web/social-recruitment/4947492720",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:27:44",
+    "scraped_at": "2026-12-03 11:10:09",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -1669,7 +1669,7 @@
     "requirements": "",
     "url": "https://zhaopin.meituan.com/web/social-recruitment/4701960271",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:27:44",
+    "scraped_at": "2026-12-03 11:10:09",
     "keywords_matched": [],
     "category": "大模型/AI测试"
   },
@@ -1687,25 +1687,7 @@
     "requirements": "",
     "url": "https://zhaopin.meituan.com/web/social-recruitment/4943066155",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:27:44",
-    "keywords_matched": [],
-    "category": "Agent评测"
-  },
-  {
-    "job_id": "3506281745",
-    "platform": "meituan",
-    "title": "LongCat - Agent评测产品经理",
-    "company": "美团",
-    "department": "核心本地商业-基础研发平台",
-    "location": "北京,上海",
-    "experience": "",
-    "education": "",
-    "salary": "",
-    "description": "1. Agent能力评测体系设计：围绕 OpenClaw、Claude Code 等主流 Agent 框架，设计并落地适配长程任务场景的评测体系，确保 Agent 在真实约束下的交付稳定性与可度量性。 2. 评测流程与资源建设：设计 Coding、数据分析等核心生产力场景的端到端评测流程，搭建自动化评测数据生产与自动化 Rubrics 生成的标准化 pipeline；同时建设具备强技术背景的专家标注资源池，确保 Case 评审、效果判定等关键环节的专业度与一致性。",
-    "requirements": "",
-    "url": "https://zhaopin.meituan.com/web/social-recruitment/3506281745",
-    "publish_date": "",
-    "scraped_at": "2026-12-02 22:27:44",
+    "scraped_at": "2026-12-03 11:10:09",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -1723,7 +1705,25 @@
     "requirements": "",
     "url": "https://zhaopin.meituan.com/web/social-recruitment/4901961935",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:27:44",
+    "scraped_at": "2026-12-03 11:10:09",
+    "keywords_matched": [],
+    "category": "Agent评测"
+  },
+  {
+    "job_id": "3506281745",
+    "platform": "meituan",
+    "title": "LongCat - Agent评测产品经理",
+    "company": "美团",
+    "department": "核心本地商业-基础研发平台",
+    "location": "北京,上海",
+    "experience": "",
+    "education": "",
+    "salary": "",
+    "description": "1. Agent能力评测体系设计：围绕 OpenClaw、Claude Code 等主流 Agent 框架，设计并落地适配长程任务场景的评测体系，确保 Agent 在真实约束下的交付稳定性与可度量性。 2. 评测流程与资源建设：设计 Coding、数据分析等核心生产力场景的端到端评测流程，搭建自动化评测数据生产与自动化 Rubrics 生成的标准化 pipeline；同时建设具备强技术背景的专家标注资源池，确保 Case 评审、效果判定等关键环节的专业度与一致性。",
+    "requirements": "",
+    "url": "https://zhaopin.meituan.com/web/social-recruitment/3506281745",
+    "publish_date": "",
+    "scraped_at": "2026-12-03 11:10:09",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -1741,7 +1741,7 @@
     "requirements": "",
     "url": "https://zhaopin.meituan.com/web/social-recruitment/4614990439",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:27:44",
+    "scraped_at": "2026-12-03 11:10:09",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -1759,7 +1759,7 @@
     "requirements": "",
     "url": "https://zhaopin.meituan.com/web/social-recruitment/4381199673",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:27:44",
+    "scraped_at": "2026-12-03 11:10:09",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -1777,7 +1777,7 @@
     "requirements": "",
     "url": "https://zhaopin.meituan.com/web/social-recruitment/4777203989",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:27:44",
+    "scraped_at": "2026-12-03 11:10:09",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -1795,7 +1795,7 @@
     "requirements": "",
     "url": "https://zhaopin.meituan.com/web/social-recruitment/4301295312",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:27:44",
+    "scraped_at": "2026-12-03 11:10:09",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -1813,7 +1813,7 @@
     "requirements": "",
     "url": "https://zhaopin.meituan.com/web/social-recruitment/4864951419",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:27:44",
+    "scraped_at": "2026-12-03 11:10:09",
     "keywords_matched": [],
     "category": "AI/Agent产品"
   },
@@ -1849,7 +1849,7 @@
     "requirements": "",
     "url": "https://zhaopin.meituan.com/web/social-recruitment/3509148119",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:27:44",
+    "scraped_at": "2026-12-03 11:10:09",
     "keywords_matched": [],
     "category": "AI/Agent产品"
   },
@@ -1867,7 +1867,7 @@
     "requirements": "",
     "url": "https://zhaopin.meituan.com/web/social-recruitment/4698722766",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:27:44",
+    "scraped_at": "2026-12-03 11:10:09",
     "keywords_matched": [],
     "category": "AI/Agent产品"
   },
@@ -1885,7 +1885,7 @@
     "requirements": "",
     "url": "https://zhaopin.meituan.com/web/social-recruitment/4780465156",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:27:44",
+    "scraped_at": "2026-12-03 11:10:09",
     "keywords_matched": [],
     "category": "AI/Agent产品"
   },
@@ -1903,7 +1903,7 @@
     "requirements": "",
     "url": "https://zhaopin.meituan.com/web/social-recruitment/3057805095",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:27:44",
+    "scraped_at": "2026-12-03 11:10:09",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -1921,7 +1921,7 @@
     "requirements": "",
     "url": "https://zhaopin.meituan.com/web/social-recruitment/3848257556",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:27:44",
+    "scraped_at": "2026-12-03 11:10:09",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -1939,7 +1939,7 @@
     "requirements": "",
     "url": "https://zhaopin.meituan.com/web/social-recruitment/4929885455",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:27:44",
+    "scraped_at": "2026-12-03 11:10:09",
     "keywords_matched": [],
     "category": "AI/Agent产品"
   },
@@ -1957,7 +1957,7 @@
     "requirements": "",
     "url": "https://zhaopin.meituan.com/web/social-recruitment/4647493132",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:27:44",
+    "scraped_at": "2026-12-03 11:10:09",
     "keywords_matched": [],
     "category": "AI/Agent产品"
   },
@@ -1975,7 +1975,7 @@
     "requirements": "",
     "url": "https://zhaopin.meituan.com/web/social-recruitment/4613923553",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:27:44",
+    "scraped_at": "2026-12-03 11:10:09",
     "keywords_matched": [],
     "category": "AI/Agent产品"
   },
@@ -1993,7 +1993,7 @@
     "requirements": "",
     "url": "https://zhaopin.meituan.com/web/social-recruitment/4564894591",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:27:44",
+    "scraped_at": "2026-12-03 11:10:09",
     "keywords_matched": [],
     "category": "AI/Agent产品"
   },
@@ -2011,7 +2011,7 @@
     "requirements": "",
     "url": "https://zhaopin.meituan.com/web/social-recruitment/4511832447",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:27:44",
+    "scraped_at": "2026-12-03 11:10:09",
     "keywords_matched": [],
     "category": "AI/Agent产品"
   },
@@ -2029,7 +2029,7 @@
     "requirements": "",
     "url": "https://zhaopin.meituan.com/web/social-recruitment/4965546547",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:27:44",
+    "scraped_at": "2026-12-03 11:10:09",
     "keywords_matched": [],
     "category": "AI/Agent产品"
   },
@@ -2047,7 +2047,7 @@
     "requirements": "",
     "url": "https://zhaopin.meituan.com/web/social-recruitment/4971222381",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:27:44",
+    "scraped_at": "2026-12-03 11:10:09",
     "keywords_matched": [],
     "category": "AI/Agent产品"
   },
@@ -2083,7 +2083,7 @@
     "requirements": "",
     "url": "https://zhaopin.kuaishou.cn/recruit/e/#/official/social/detail/26961",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:28:40",
+    "scraped_at": "2026-12-03 11:11:03",
     "keywords_matched": [],
     "category": "大模型/AI测试"
   },
@@ -2101,7 +2101,7 @@
     "requirements": "",
     "url": "https://zhaopin.kuaishou.cn/recruit/e/#/official/social/detail/20646",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:28:40",
+    "scraped_at": "2026-12-03 11:11:03",
     "keywords_matched": [],
     "category": "测试开发(AI方向)"
   },
@@ -2119,7 +2119,7 @@
     "requirements": "",
     "url": "https://zhaopin.kuaishou.cn/recruit/e/#/official/social/detail/30282",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:28:40",
+    "scraped_at": "2026-12-03 11:11:03",
     "keywords_matched": [],
     "category": "AI/Agent产品"
   },
@@ -2137,7 +2137,7 @@
     "requirements": "",
     "url": "https://zhaopin.kuaishou.cn/recruit/e/#/official/social/detail/32325",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:28:40",
+    "scraped_at": "2026-12-03 11:11:03",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -2155,7 +2155,7 @@
     "requirements": "",
     "url": "https://zhaopin.kuaishou.cn/recruit/e/#/official/social/detail/32797",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:28:40",
+    "scraped_at": "2026-12-03 11:11:03",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -2173,7 +2173,7 @@
     "requirements": "",
     "url": "https://zhaopin.kuaishou.cn/recruit/e/#/official/social/detail/31300",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:28:40",
+    "scraped_at": "2026-12-03 11:11:03",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -2191,7 +2191,7 @@
     "requirements": "",
     "url": "https://zhaopin.kuaishou.cn/recruit/e/#/official/social/detail/31740",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:28:40",
+    "scraped_at": "2026-12-03 11:11:03",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -2209,7 +2209,7 @@
     "requirements": "",
     "url": "https://zhaopin.kuaishou.cn/recruit/e/#/official/social/detail/29965",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:28:40",
+    "scraped_at": "2026-12-03 11:11:03",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -2227,7 +2227,7 @@
     "requirements": "",
     "url": "https://zhaopin.kuaishou.cn/recruit/e/#/official/social/detail/30460",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:28:40",
+    "scraped_at": "2026-12-03 11:11:03",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -2245,7 +2245,7 @@
     "requirements": "",
     "url": "https://zhaopin.kuaishou.cn/recruit/e/#/official/social/detail/29782",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:28:40",
+    "scraped_at": "2026-12-03 11:11:03",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -2263,7 +2263,7 @@
     "requirements": "",
     "url": "https://zhaopin.kuaishou.cn/recruit/e/#/official/social/detail/31115",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:28:40",
+    "scraped_at": "2026-12-03 11:11:03",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -2281,7 +2281,7 @@
     "requirements": "",
     "url": "https://zhaopin.kuaishou.cn/recruit/e/#/official/social/detail/31178",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:28:40",
+    "scraped_at": "2026-12-03 11:11:03",
     "keywords_matched": [],
     "category": "大模型/AI测试"
   },
@@ -2299,7 +2299,7 @@
     "requirements": "",
     "url": "https://zhaopin.kuaishou.cn/recruit/e/#/official/social/detail/32163",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:28:40",
+    "scraped_at": "2026-12-03 11:11:03",
     "keywords_matched": [],
     "category": "大模型/AI测试"
   },
@@ -2317,7 +2317,7 @@
     "requirements": "",
     "url": "https://zhaopin.kuaishou.cn/recruit/e/#/official/social/detail/29854",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:28:40",
+    "scraped_at": "2026-12-03 11:11:03",
     "keywords_matched": [],
     "category": "大模型/AI测试"
   },
@@ -2335,7 +2335,7 @@
     "requirements": "",
     "url": "https://zhaopin.kuaishou.cn/recruit/e/#/official/social/detail/31728",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:28:40",
+    "scraped_at": "2026-12-03 11:11:03",
     "keywords_matched": [],
     "category": "大模型/AI测试"
   },
@@ -2353,7 +2353,7 @@
     "requirements": "任职资格\n1. 具备较强的数据和工程能力：计算机、人工智能、数据科学或相关背景，具有良好的编程能力，能够独立完成数据处理、评测系统和实验平台相关研发工作\n2. 有 AI / LLM / Agent 相关实践经验：熟悉 Prompt、RAG、Tool Calling、Agent 等基础技术，对 LLM 输出的不确定性、评估难点和常见问题有实际理解\n3. 有较强的指标设计与实验意识：能够将模糊的“效果好不好”拆解为可衡量指标，并设计合理的数据集、实验方法和评测标准；有 A/B Test、实验平台、搜索推荐评估或机器学习评估经验更佳。\n4. 具备较强的问题分析和归因能力：能够从复杂 Trace、Badcase 和用户反馈中发现规律，建立合理的问题分类和归因框架，并将问题转化为可执行的优化方向。\n5. 对 Evaluation 有深入思考：理解准确率等传统指标无法完全覆盖 Agent 质量，能够针对任务完成、过程质量、开放式输出、复杂轨迹等问题设计新的评测方法。\n6. 强业务效果意识：不把评测平台本身作为最终目标，能够理解评测的价值最终体现在业务效果提升、迭代效率提升和生产风险降低\n\n加分项\n1.有 LLM Evaluation、LLM-as-Judge、Agent Evaluation 相关经验\n2.有搜索、推荐、广告、NLP、机器学习平台的评估体系建设经验\n3.有数据飞轮、自动数据生成、Reward Model、RLHF / RLAIF / Agentic RL 相关经验\n4.有实验平台、数据平台或 MLOps 平台建设经验\n5.对模型能力、Agent 架构与 Evaluation 三者之间的关系有较深入的技术判断",
     "url": "https://job.xiaohongshu.com/social/position/21896",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:29:10",
+    "scraped_at": "2026-12-03 11:11:34",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -2371,7 +2371,7 @@
     "requirements": "1. 本科及以上学历，有生产级 Agent 或复杂 AI 应用评测经验，主导过从质量定义、方案设计到平台建设和业务落地的完整过程。\n2. 理解 harness、上下文、memory、工具调用和模型选择，能结合执行过程定位效果问题。\n3. 掌握评测集采样、Rubric、LLM-as-a-Judge、人评/机评校准和对照实验，能判断评测是否可信、结论能否支持决策。\n4. 平台工程能力扎实，能带领团队建设任务调度、执行环境、评分和报告能力，并参与解决关键技术问题。\n5. 有团队管理、业务理解和跨团队推动能力，能结合具体场景制定质量标准，推动平台建设与业务 BP 共同落地。\n有多 Agent 共用底座的评测经验，或评测平台在多个业务团队落地的经验，加分。",
     "url": "https://job.xiaohongshu.com/social/position/23059",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:29:20",
+    "scraped_at": "2026-12-03 11:11:44",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -2389,7 +2389,7 @@
     "requirements": "1、本科及以上学历，计算机、软件工程、人工智能、数据科学等相关专业，具备 5 年以上后端、数据平台、质量平台或分布式系统研发经验。\n2、主导或深度参与过评测平台、训练数据平台、Agent 运行时或大规模任务执行系统的架构设计，具备分布式任务调度、并行执行及成本治理能力。\n3、熟练掌握 Python、Java、Go 中至少一种编程语言，具备良好的 SQL、数据处理及后端工程能力。\n4、熟悉大模型训练采样与 Agent 在线推理流程，理解上下文管理、工具调用与任务状态对模型行为的影响，能够定位训练环境与线上执行行为的差异。\n5、具备评测或训练语料建设经验，熟悉采样、标注、去重、版本与权限管理，能够针对具体能力缺口设计样本，并防止训练数据泄漏到评测集。\n6、熟悉人工评审、LLM-as-a-Judge、消融实验和 A/B 实验，能够验证失败归因与语料优化收益，并协同算法、产品及工程团队推动改进落地。\n加分项\n1、有 Agent 训推一体架构、工具仿真或多轮强化学习环境建设经验，有基于线上轨迹校准仿真环境的实践。\n2、有自动归因、动态评测集或评审器校准经验，曾通过线上问题定位评测盲区并验证改进效果。\n3、有监督微调、偏好优化或强化学习语料建设经验，有通过难例挖掘、轨迹合成或数据配比实验提升模型能力的案例。\n4、有搜索、推荐、知识问答或复杂任务型 Agent 端到端评测经验，或有开源评测框架贡献、基准建设经验。",
     "url": "https://job.xiaohongshu.com/social/position/21976",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:29:20",
+    "scraped_at": "2026-12-03 11:11:44",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -2407,7 +2407,7 @@
     "requirements": "1、5年以内工作经验，有评测体系设计经验，理解搜索产品逻辑\n2、理解 LLM 基本能力边界，对 AI 评测（标注质量、自动化评估、人机协同）有认知\n3、逻辑清晰，善于将复杂问题结构化，能有效推动跨团队协作落地",
     "url": "https://job.xiaohongshu.com/social/position/21336",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:29:20",
+    "scraped_at": "2026-12-03 11:11:44",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -2425,7 +2425,7 @@
     "requirements": "1、具备优秀的阅读理解、研究分析和中文写作能力，能处理复杂材料、核验信息并形成结构清楚的判断。\n2、在数学、物理、自然科学、计算机、工程、人文社科或其他专业领域拥有系统训练或扎实实践经验；专业不限，重视逻辑推理、研究方法与解决复杂问题的能力。\n3、能设计有挑战但公平的问题，理解“难题”与“好题”的区别，能够解释一道题具体测量什么能力。\n4、有较强的证据意识，能区分事实、推断与个人偏好；面对开放问题，能形成有依据的评价标准，而非仅凭直觉打分。\n5、对大模型有持续兴趣和深入使用经验，愿意细致分析模型回答与任务过程，并根据试测结果反复改进任务。\n6、理解 Agent 的基本工作方式，包括任务规划、工具调用、搜索、代码执行与结果验证；能够阅读结构化执行记录，将用户目标、过程行为与最终结果关联起来分析。\n7、具备基本的实验与数据意识，能够通过控制变量、对照案例和重复验证区分模型错误与工具或环境问题；不要求独立训练模型，但需要能与算法团队讨论归因依据。\n8、具备良好的协作与反馈能力，能与算法及产品伙伴共同推进评测项目。",
     "url": "https://job.xiaohongshu.com/social/position/22455",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:29:20",
+    "scraped_at": "2026-12-03 11:11:44",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -2443,7 +2443,7 @@
     "requirements": "1、具备扎实的机器学习、深度学习与概率统计基础，理解大语言模型或多模态模型的训练、推理及后训练方法，能够结合模型机制设计评测方案。\n2、熟练使用 Python，具备良好的软件设计与工程实现能力，能够独立开发评测框架、数据流水线或实验分析工具；熟悉 Linux、并行或异步任务处理及常见模型推理接口。\n3、具备大模型评测、模型训练、Agent、Coding、多模态或相关算法研发经验，能够独立完成问题定义、技术方案、实验验证及系统落地。\n4、理解自动评分、模型裁判或可执行验证的基本方法，能够分析评分偏差、数据污染、评估噪声与指标失真等问题。\n5、熟悉实验设计与统计分析，能够使用合理的采样、对照和显著性分析方法，判断模型变化是否真实、稳定且可泛化。\n6、具备较强的技术研究与跨团队协作能力，能深入分析模型输出和执行轨迹，并与训练、基础设施及能力评测团队共同推进问题解决。",
     "url": "https://job.xiaohongshu.com/social/position/21093",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:29:20",
+    "scraped_at": "2026-12-03 11:11:44",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -2461,7 +2461,7 @@
     "requirements": "1、有模型评测或 AI 应用效果评估相关的实际经验，能够从具体场景出发设计评测，而不只停留在通用指标或 benchmark。\n2、理解大模型的能力边界，能把业务需求转化为可测试的模型要求，并判断问题更可能来自模型还是应用链路。\n3、具备良好的分析和判断能力，能从评测结果中识别关键问题，并推动相关团队采取行动。\n4、能与模型、产品和业务团队有效协作，适应快速变化的业务场景。\n\n加分项：\n有大模型团队的训练或评测体系经验，同时也经历过创业团队或快速迭代环境。\n有从零搭建场景评测集、持续用于模型或产品迭代的经验。\n能用代码或脚本亲自完成评测相关工作。",
     "url": "https://job.xiaohongshu.com/social/position/23153",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:29:20",
+    "scraped_at": "2026-12-03 11:11:44",
     "keywords_matched": [],
     "category": "Agent评测"
   },
@@ -2479,7 +2479,7 @@
     "requirements": "",
     "url": "https://job.xiaohongshu.com/social/position/9997",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:29:29",
+    "scraped_at": "2026-12-03 11:11:53",
     "keywords_matched": [],
     "category": "大模型/AI测试"
   },
@@ -2497,9 +2497,81 @@
     "requirements": "",
     "url": "https://vrfi1sk8a0.jobs.feishu.cn/index/position/7699463049644443940/detail",
     "publish_date": "",
-    "scraped_at": "2026-12-02 22:34:34",
+    "scraped_at": "2026-12-03 11:16:56",
     "keywords_matched": [],
     "category": "Agent评测"
+  },
+  {
+    "job_id": "7683791956434979078",
+    "platform": "feishu",
+    "title": "Agent高级产品经理",
+    "company": "百川智能",
+    "department": "",
+    "location": "北京",
+    "experience": "",
+    "education": "",
+    "salary": "",
+    "description": "1、负责医疗健康领域 AI Agent 产品的规划、设计与落地，围绕儿童、孕产妇、减重、慢病管理、术后随访等垂直场景，打造面向真实用户的 AI 医生和 AI 健康服务产品。\n2、深入理解客户和业务需求，将模糊需求转化为明确的服务对象、核心任务、触发时机、服务流程、交付结果和风险边界。\n3、负责 Agent 的角色定位、服务边界、交互方式、Prompt、Skill、工具调用、数据连接和主动触达机制设计。\n4、负责标准化 AI Agent 共创与交付平台的产品规划，设计从需求沟通、Agent 创建、模拟体验、持续调整、测试评估到上线交付的完整流程。\n5、将成熟的医疗健康案例沉淀为可复用的场景模板、能力模块、产品规范和交付方法，提升 Agent 产品的设计和交付效率。\n6、负责 AI Agent 的用户体验、医疗安全和服务质量，设计风险识别、用户确认、人工交接、异常处理和数据安全等机制。\n7、建立覆盖多轮对话、工具调用、风险处置和业务结果的测试评估体系，推动产品持续迭代和质量提升。\n8、在AI基建完善的环境下，有一定的全栈独立闭环能力。",
+    "requirements": "",
+    "url": "https://cq6qe6bvfr6.jobs.feishu.cn/baichuanzhaopin/position/7683791956434979078/detail",
+    "publish_date": "",
+    "scraped_at": "2026-12-03 11:17:49",
+    "keywords_matched": [],
+    "category": "AI/Agent产品"
+  },
+  {
+    "job_id": "7611439370256156954",
+    "platform": "feishu",
+    "title": "兼职肿瘤科医生（医学评测/内容审核方向）",
+    "company": "百川智能",
+    "department": "",
+    "location": "北京",
+    "experience": "",
+    "education": "",
+    "salary": "",
+    "description": "1. 参与肿瘤科相关医学内容的评测、审核与标注工作。\n2. 基于病例信息、检查结果、诊疗建议或问答内容，对医学准确性、逻辑性及规范性进行评估。\n3. 对肿瘤相关内容输出专业反馈，协助优化医学内容质量。\n4. 按照项目标准完成任务，并参与规则校准及质量复核。",
+    "requirements": "",
+    "url": "https://cq6qe6bvfr6.jobs.feishu.cn/baichuanzhaopin/position/7611439370256156954/detail",
+    "publish_date": "",
+    "scraped_at": "2026-12-03 11:17:51",
+    "keywords_matched": [],
+    "category": "Agent评测"
+  },
+  {
+    "job_id": "2088450750270324736",
+    "platform": "tencent",
+    "title": "AI产品经理-AI平台（Agent）方向",
+    "company": "腾讯",
+    "department": "CDG",
+    "location": "深圳",
+    "experience": "两年以上工作经验",
+    "education": "",
+    "salary": "",
+    "description": "1.负责金融科技AI平台产品的规划、设计和迭代，覆盖 Agent 研发流程、观测、追踪、安全、调优及成本控制等方案；\n2.负责金融科技AI工具平台，挖掘技术/非技术用户内部场景痛点，完善产品能力；\n3.参与组织级研发体系升级，梳理并设计多角色 Agent协同产品解决方案；\n4.建立 AI 服务效果评估治理，通过数据、用户反馈和 Badcase 持续优化产品。",
+    "requirements": "",
+    "url": "http://careers.tencent.com/jobdesc.html?postId=2088450750270324736",
+    "publish_date": "2026年11月13日",
+    "scraped_at": "2026-12-02 22:14:28",
+    "keywords_matched": [],
+    "category": "AI/Agent产品"
+  },
+  {
+    "job_id": "100057920009",
+    "platform": "alibaba",
+    "title": "阿里云智能-测试开发工程师/专家-云原生质量&稳定性团队",
+    "company": "阿里巴巴",
+    "department": "",
+    "location": "杭州",
+    "experience": "3年以上",
+    "education": "本科",
+    "salary": "",
+    "description": "1.测试策略的制定和风险控制：具备较高的风险意识，能够协调多个开发团队，制定符合产品特点和风险需求的测试计划和策略，具备持续优化和调整测试结果的能力\n2.测试用例设计和测试自动化：关注产品的功能，性能，质量数据（迭代周期，功能列表，故障缺陷，质量趋势分析等），保证产品对外服务的稳定性。\n3.测试工具开发和维护：具备开发测试工具的能力，能够利用工具提升测试覆盖度和验收效率\n4.流程优化和效能提升：熟悉CICD，通过流程改进、测试技术革新或新技术的引入，提升工程效能和产品质量",
+    "requirements": "1.具备 java/C++/Go 的研发/测试工作经验，熟练掌握主流的go/java/python/shell的框架使用，了解原理，能开发测试框架、持续集成工具和插件；有工具平台的开发能力。\n2.有E2E测试经验、熟悉Playwright/Cypress/Selenium等框架，有完整的Web产品端到端测试经验，能独立搭建和维护自动化测试体系\n3.有大型的分布式系统的理论知识和测试/架构经验，了解主流技术和公共云相关的产品，有AI Agent产品，或云原生产品相关的测试&开发经验者优先考虑\n4.有做过分布式系统的专项性能测试、高可用测试、稳定性保障的经验者优先考虑\n5.在CICD（持续集成/持续交付）方面有经验，做过工程效能优化的经验者优先考虑\n6.有编写AI Agent经验，尤其是测试用例生成、以AI的方式优化工程效能的经验者优先",
+    "url": "https://talent.alibaba.com/off-campus/position-detail?positionId=100057920009",
+    "publish_date": "",
+    "scraped_at": "2026-12-02 22:18:35",
+    "keywords_matched": [],
+    "category": "测试开发(AI方向)"
   },
   {
     "job_id": "7663024680303872306",
@@ -2536,42 +2608,6 @@
     "scraped_at": "2026-12-02 22:34:48",
     "keywords_matched": [],
     "category": "测试开发(AI方向)"
-  },
-  {
-    "job_id": "7683791956434979078",
-    "platform": "feishu",
-    "title": "Agent高级产品经理",
-    "company": "百川智能",
-    "department": "",
-    "location": "北京",
-    "experience": "",
-    "education": "",
-    "salary": "",
-    "description": "1、负责医疗健康领域 AI Agent 产品的规划、设计与落地，围绕儿童、孕产妇、减重、慢病管理、术后随访等垂直场景，打造面向真实用户的 AI 医生和 AI 健康服务产品。\n2、深入理解客户和业务需求，将模糊需求转化为明确的服务对象、核心任务、触发时机、服务流程、交付结果和风险边界。\n3、负责 Agent 的角色定位、服务边界、交互方式、Prompt、Skill、工具调用、数据连接和主动触达机制设计。\n4、负责标准化 AI Agent 共创与交付平台的产品规划，设计从需求沟通、Agent 创建、模拟体验、持续调整、测试评估到上线交付的完整流程。\n5、将成熟的医疗健康案例沉淀为可复用的场景模板、能力模块、产品规范和交付方法，提升 Agent 产品的设计和交付效率。\n6、负责 AI Agent 的用户体验、医疗安全和服务质量，设计风险识别、用户确认、人工交接、异常处理和数据安全等机制。\n7、建立覆盖多轮对话、工具调用、风险处置和业务结果的测试评估体系，推动产品持续迭代和质量提升。\n8、在AI基建完善的环境下，有一定的全栈独立闭环能力。",
-    "requirements": "",
-    "url": "https://cq6qe6bvfr6.jobs.feishu.cn/baichuanzhaopin/position/7683791956434979078/detail",
-    "publish_date": "",
-    "scraped_at": "2026-12-02 22:35:31",
-    "keywords_matched": [],
-    "category": "AI/Agent产品"
-  },
-  {
-    "job_id": "7611439370256156954",
-    "platform": "feishu",
-    "title": "兼职肿瘤科医生（医学评测/内容审核方向）",
-    "company": "百川智能",
-    "department": "",
-    "location": "北京",
-    "experience": "",
-    "education": "",
-    "salary": "",
-    "description": "1. 参与肿瘤科相关医学内容的评测、审核与标注工作。\n2. 基于病例信息、检查结果、诊疗建议或问答内容，对医学准确性、逻辑性及规范性进行评估。\n3. 对肿瘤相关内容输出专业反馈，协助优化医学内容质量。\n4. 按照项目标准完成任务，并参与规则校准及质量复核。",
-    "requirements": "",
-    "url": "https://cq6qe6bvfr6.jobs.feishu.cn/baichuanzhaopin/position/7611439370256156954/detail",
-    "publish_date": "",
-    "scraped_at": "2026-12-02 22:35:34",
-    "keywords_matched": [],
-    "category": "Agent评测"
   },
   {
     "job_id": "100046500002",
