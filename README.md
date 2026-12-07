@@ -1,6 +1,6 @@
 # AI 岗位雷达
 
-> 更新时间: 2026-12-07 09:37 | 岗位总数: **436**
+> 更新时间: 2026-12-07 22:51 | 岗位总数: **437**
 
 自动追踪大模型测试 / AI测试 / Agent评测 / 测试开发(AI方向) / AI产品 相关岗位。
 
@@ -15,7 +15,7 @@
 | 大模型/AI测试 | 大模型评测、算法测试、AI质量保障 | 56 |
 | 测试开发(AI方向) | AI方向的测试开发、评测平台、自动化框架 | 88 |
 | Agent评测 | Agent/大模型效果评测、Benchmark建设 | 167 |
-| AI/Agent产品 | AI策略产品、Agent产品、AIGC产品 | 125 |
+| AI/Agent产品 | AI策略产品、Agent产品、AIGC产品 | 126 |
 
 ## 筛选条件
 
@@ -37,9 +37,9 @@
 | [百度](jobs/百度.md) | ✅ 已接入 | 46 |
 | [阿里巴巴](jobs/阿里巴巴.md) | ✅ 已接入 | 44 |
 | [快手](jobs/快手.md) | ✅ 已接入 | 38 |
-| [阿里巴巴(集团主站)](jobs/阿里巴巴.md) | ✅ 已接入 | 33 |
+| [阿里巴巴(集团主站)](jobs/阿里巴巴.md) | ✅ 已接入 | 34 |
 | [小红书](jobs/小红书.md) | ✅ 已接入 | 23 |
-| [飞书招聘(MiniMax/智谱AI/商汤/零一万物/百川)](jobs/百川智能.md) | ✅ 已接入 | 22 |
+| [飞书招聘(MiniMax/智谱AI/商汤/零一万物/百川)](jobs/MiniMax.md) | ✅ 已接入 | 22 |
 | [网易](jobs/网易.md) | ✅ 已接入 | 11 |
 | [MokaHR(DeepSeek/Kimi)](jobs/Kimi.md) | ✅ 已接入 | 5 |
 | [滴滴](jobs/滴滴.md) | ✅ 已接入 | 2 |
@@ -54,7 +54,7 @@
 | 猎聘 | 📋 计划中 | - |
 | 脉脉 | 📋 计划中 | - |
 
-**✅ 已接入（12 家）**：[字节跳动](jobs/字节跳动.md)、[腾讯](jobs/腾讯.md)、[美团](jobs/美团.md)、[百度](jobs/百度.md)、[阿里巴巴](jobs/阿里巴巴.md)、[快手](jobs/快手.md)、[阿里巴巴(集团主站)](jobs/阿里巴巴.md)、[小红书](jobs/小红书.md)、[飞书招聘(MiniMax/智谱AI/商汤/零一万物/百川)](jobs/百川智能.md)、[网易](jobs/网易.md)、[MokaHR(DeepSeek/Kimi)](jobs/Kimi.md)、[滴滴](jobs/滴滴.md)
+**✅ 已接入（12 家）**：[字节跳动](jobs/字节跳动.md)、[腾讯](jobs/腾讯.md)、[美团](jobs/美团.md)、[百度](jobs/百度.md)、[阿里巴巴](jobs/阿里巴巴.md)、[快手](jobs/快手.md)、[阿里巴巴(集团主站)](jobs/阿里巴巴.md)、[小红书](jobs/小红书.md)、[飞书招聘(MiniMax/智谱AI/商汤/零一万物/百川)](jobs/MiniMax.md)、[网易](jobs/网易.md)、[MokaHR(DeepSeek/Kimi)](jobs/Kimi.md)、[滴滴](jobs/滴滴.md)
 
 **🔧 调试中（3 家）**：京东、华为、蚂蚁集团（爬虫已编写，数据接入调试中）
 
@@ -64,18 +64,18 @@
 
 | 平台 | 最近抓取 | 状态 | 原始 → 入库 | 在库岗位 |
 | --- | --- | --- | --- | --- |
-| 小红书 | 9小时前 | 🟢 | 23 | 23 |
-| 腾讯 | 9小时前 | 🟢 | 66 | 66 |
-| 阿里巴巴 | 9小时前 | 🟢 | 44 | 44 |
-| 网易 | 9小时前 | 🟢 | 11 | 11 |
-| MokaHR(DeepSeek/Kimi) | 9小时前 | 🟢 | 5 | 5 |
-| 美团 | 9小时前 | 🟢 | 63 | 63 |
-| 快手 | 9小时前 | 🟢 | 38 | 38 |
-| 飞书招聘(MiniMax/智谱AI/商汤/零一万物/百川) | 9小时前 | 🟢 | 22 | 22 |
-| 滴滴 | 9小时前 | 🟢 | 2 | 2 |
-| 字节跳动 | 9小时前 | 🟢 | 83 | 83 |
-| 百度 | 9小时前 | 🟢 | 46 | 46 |
-| 阿里巴巴(集团主站) | 9小时前 | 🟢 | 33 | 33 |
+| 小红书 | 22小时前 | 🟢 | 23 | 23 |
+| 腾讯 | 22小时前 | 🟢 | 66 | 66 |
+| 阿里巴巴 | 22小时前 | 🟢 | 44 | 44 |
+| 网易 | 22小时前 | 🟢 | 11 | 11 |
+| MokaHR(DeepSeek/Kimi) | 22小时前 | 🟢 | 5 | 5 |
+| 美团 | 22小时前 | 🟢 | 63 | 63 |
+| 快手 | 22小时前 | 🟢 | 38 | 38 |
+| 飞书招聘(MiniMax/智谱AI/商汤/零一万物/百川) | 22小时前 | 🟢 | 22 | 22 |
+| 滴滴 | 22小时前 | 🟢 | 2 | 2 |
+| 字节跳动 | 22小时前 | 🟢 | 83 | 83 |
+| 百度 | 22小时前 | 🟢 | 46 | 46 |
+| 阿里巴巴(集团主站) | 22小时前 | 🟢 | 34 | 34 |
 
 ---
 
@@ -570,9 +570,9 @@ _AI/Agent产品 29 / Agent评测 22 / 测试开发(AI方向) 8 / 大模型/AI测
 | [证券-AI产品经理-Agent方向](http://careers.tencent.com/jobdesc.html?postId=2110653070814916608) | AI/Agent产品 | 深圳 | CDG |
 | [魔方高级 AIGC产品经理（大模型方向）](http://careers.tencent.com/jobdesc.html?postId=2071610936929730560) | AI/Agent产品 | 深圳 | IEG |
 
-### [阿里巴巴](jobs/阿里巴巴.md)（77 个岗位）
+### [阿里巴巴](jobs/阿里巴巴.md)（78 个岗位）
 
-_测试开发(AI方向) 25 / AI/Agent产品 21 / Agent评测 16 / 大模型/AI测试 15_
+_测试开发(AI方向) 25 / AI/Agent产品 22 / Agent评测 16 / 大模型/AI测试 15_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
@@ -651,6 +651,7 @@ _测试开发(AI方向) 25 / AI/Agent产品 21 / Agent评测 16 / 大模型/AI�
 | [淘天供应链产品技术部-AI Agent 应用开发工程师-库存与分销](https://talent.alibaba.com/off-campus/position-detail?positionId=100060800001) | AI/Agent产品 | 杭州 |  |
 | [淘宝平台事业部-AI产品经理-（Agent 方向）](https://talent.alibaba.com/off-campus/position-detail?positionId=100050480002) | AI/Agent产品 | 杭州 |  |
 | [淘宝闪购-AI产品经理（餐饮Agent方案）-成都](https://talent.alibaba.com/off-campus/position-detail?positionId=100059480002) | AI/Agent产品 | 成都 |  |
+| [阿里云智能-Agent平台产品专家-杭州](https://talent.alibaba.com/off-campus/position-detail?positionId=100046920004) | AI/Agent产品 | 杭州 |  |
 | [阿里控股-Agent产品经理-杭州](https://talent.alibaba.com/off-campus/position-detail?positionId=100049480001) | AI/Agent产品 | 杭州 |  |
 | [高德-资深产品经理-车载Agent 方向](https://talent.alibaba.com/off-campus/position-detail?positionId=100042400002) | AI/Agent产品 | 北京 |  |
 
@@ -663,10 +664,10 @@ _测试开发(AI方向) 25 / AI/Agent产品 21 / Agent评测 16 / 大模型/AI�
 | 北京 | 198 |
 | 深圳 | 51 |
 | 上海 | 38 |
-| 杭州 | 36 |
+| 杭州 | 37 |
 | 广州 | 21 |
 | 成都 | 9 |
 
 ---
 
-*数据自动采集，更新于 2026-12-07 09:37。仅供求职参考。*
+*数据自动采集，更新于 2026-12-07 22:51。仅供求职参考。*
