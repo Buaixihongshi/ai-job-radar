@@ -1,6 +1,6 @@
 # AI 岗位雷达
 
-> 更新时间: 2026-12-22 07:34 | 岗位总数: **474**
+> 更新时间: 2026-12-22 16:55 | 岗位总数: **474**
 
 自动追踪大模型测试 / AI测试 / Agent评测 / 测试开发(AI方向) / AI产品 相关岗位。
 
@@ -64,18 +64,18 @@
 
 | 平台 | 最近抓取 | 状态 | 原始 → 入库 | 在库岗位 |
 | --- | --- | --- | --- | --- |
-| 小红书 | 7小时前 | 🟢 | 24 | 24 |
-| 腾讯 | 7小时前 | 🟢 | 70 | 70 |
-| 阿里巴巴 | 7小时前 | 🟢 | 47 | 47 |
-| 网易 | 7小时前 | 🟢 | 12 | 12 |
-| MokaHR(DeepSeek/Kimi) | 7小时前 | 🟢 | 5 | 5 |
-| 美团 | 7小时前 | 🟢 | 67 | 67 |
-| 快手 | 7小时前 | 🟢 | 40 | 40 |
-| 飞书招聘(MiniMax/智谱AI/商汤/零一万物/百川) | 7小时前 | 🟢 | 22 | 22 |
-| 滴滴 | 7小时前 | 🟢 | 2 | 2 |
-| 字节跳动 | 7小时前 | 🟢 | 83 | 83 |
-| 百度 | 7小时前 | 🟢 | 46 | 46 |
-| 阿里巴巴(集团主站) | 7小时前 | 🟢 | 56 | 56 |
+| 小红书 | 16小时前 | 🟢 | 24 | 24 |
+| 腾讯 | 16小时前 | 🟢 | 70 | 70 |
+| 阿里巴巴 | 16小时前 | 🟢 | 47 | 47 |
+| 网易 | 16小时前 | 🟢 | 12 | 12 |
+| MokaHR(DeepSeek/Kimi) | 16小时前 | 🟢 | 5 | 5 |
+| 美团 | 16小时前 | 🟢 | 67 | 67 |
+| 快手 | 16小时前 | 🟢 | 40 | 40 |
+| 飞书招聘(MiniMax/智谱AI/商汤/零一万物/百川) | 16小时前 | 🟢 | 22 | 22 |
+| 滴滴 | 16小时前 | 🟢 | 2 | 2 |
+| 字节跳动 | 16小时前 | 🟢 | 83 | 83 |
+| 百度 | 16小时前 | 🟢 | 46 | 46 |
+| 阿里巴巴(集团主站) | 16小时前 | 🟢 | 56 | 56 |
 
 ---
 
@@ -629,8 +629,8 @@ _AI/Agent产品 30 / Agent评测 29 / 测试开发(AI方向) 27 / 大模型/AI�
 | [菜鸟驿站-高级测试开发工程师-杭州](https://talent.alibaba.com/off-campus/position-detail?positionId=100043700001) | 测试开发(AI方向) | 杭州 |  |
 | [诚云科技-测试开发工程师-CTO](https://talent.alibaba.com/off-campus/position-detail?positionId=100062140001) | 测试开发(AI方向) | 杭州 |  |
 | [阿里云智能-测试开发工程师/专家-云原生质量&稳定性团队](https://talent.alibaba.com/off-campus/position-detail?positionId=100057920009) | 测试开发(AI方向) | 杭州 |  |
-| [阿里云智能-终端智能创新业务 AI管控平台测试开发专家-杭州/上海/北京/深圳](https://talent.alibaba.com/off-campus/position-detail?positionId=100061740003) | 测试开发(AI方向) | 北京 |  |
-| [阿里云智能-终端智能创新业务 模型与Agent产品测试开发专家-杭州/上海/北京/深圳](https://talent.alibaba.com/off-campus/position-detail?positionId=100061740002) | 测试开发(AI方向) | 北京 |  |
+| [阿里云智能-终端智能创新业务 AI管控平台测试开发专家-杭州](https://talent.alibaba.com/off-campus/position-detail?positionId=100061740003) | 测试开发(AI方向) | 杭州 |  |
+| [阿里云智能-终端智能创新业务 模型与Agent产品测试开发专家-杭州](https://talent.alibaba.com/off-campus/position-detail?positionId=100061740002) | 测试开发(AI方向) | 杭州 |  |
 | [高德-高级测试开发工程师-北京](https://talent.alibaba.com/off-campus/position-detail?positionId=100048740003) | 测试开发(AI方向) | 北京 |  |
 | [ATH-企业AI事业部-AI Agent 评测与效果优化工程师-Qoder](https://talent.alibaba.com/off-campus/position-detail?positionId=100010743001) | Agent评测 | 杭州 |  |
 | [ATH-大模型产品经理（评测方向）-医生平台](https://talent.alibaba.com/off-campus/position-detail?positionId=100059560004) | Agent评测 | 北京 |  |
@@ -698,13 +698,13 @@ _AI/Agent产品 30 / Agent评测 29 / 测试开发(AI方向) 27 / 大模型/AI�
 
 | 城市 | 岗位数 |
 | --- | --- |
-| 北京 | 222 |
+| 北京 | 220 |
 | 深圳 | 53 |
-| 杭州 | 42 |
+| 杭州 | 44 |
 | 上海 | 39 |
 | 广州 | 23 |
 | 成都 | 10 |
 
 ---
 
-*数据自动采集，更新于 2026-12-22 07:34。仅供求职参考。*
+*数据自动采集，更新于 2026-12-22 16:55。仅供求职参考。*
